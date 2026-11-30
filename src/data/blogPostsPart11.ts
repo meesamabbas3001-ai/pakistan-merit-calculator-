@@ -303,4 +303,152 @@ export const BLOG_POSTS_PART11: BlogPost[] = [
     ],
     relatedCalculators: ["nums", "kemu", "duhs"],
   },
+  {
+    slug: "uhs-quota-first-selection-list-results-2026",
+    image: "/blog/uhs-quota-first-selection-list-results-2026.svg",
+    imageAlt: "UHS quota 1st selection list 2026 results illustration — 214 candidates selected, fee and joining deadline Thursday 3 December 5 PM",
+    title: "UHS Quota 1st Selection List 2026 Results (27 November): 214 Selected, Fee & Joining Deadline 3 December",
+    description:
+      "The UHS quota 1st selection list for MBBS 2026-27 is out (27 November) — 214 candidates across 7 categories, top aggregate 97.5030%. Selected candidates must pay the fee and join by Thursday 3 December 2026, 5:00 PM. Exact steps, fee truth, verification warning, and the 2nd list on 4 December.",
+    category: "Guides",
+    date: "November 2026",
+    readTime: "8 min read",
+    intro:
+      "The list quota candidates have been waiting for is out. The University of Health Sciences (UHS), Lahore published the First College-Wise Selection List for MBBS quota seats for session 2026-27 on Friday 27 November 2026: 214 candidates from Islamabad, Azad Jammu and Kashmir, Gilgit-Baltistan, Balochistan and the former FATA areas have been allotted seats in Punjab's public medical colleges. If your name is on it, the clock is already running — fee payment and college joining must both be complete by Thursday 3 December 2026 at 5:00 PM, three working days from the list. This guide explains who got in, how to check your name, the exact fee and joining steps in the UHS notice, what the fee actually is (and what it is not), the provincial-verification condition that makes this list different from the open-merit lists, and what the 2nd list on 4 December means if your name is missing. Dates, counts and steps come from the official UHS list and notice of 27 November 2026; category figures counted from the official list are labelled as counted, and anything UHS has not published — your exact fee amount, later-list deadlines — is stated as unpublished instead of guessed.",
+    sections: [
+      {
+        heading: "The list is out: 214 names, deadline Thursday 3 December, 5:00 PM",
+        paragraphs: [
+          "This is the first college-wise allocation of the 214 MBBS quota seats (the 38 BDS quota seats run on a later calendar, covered below). It is built from the final merit list of 17 November, which followed the provisional list of 13 November. Every selected candidate is assigned one public medical college in Punjab, inside their own quota category, in merit order, according to the preferences locked in their application on quotambbs.uhs.edu.pk.",
+          "The deadline in the notice is short and exact: three working days, ending Thursday 3 December 2026 at 5:00 PM. By that time a selected candidate must have downloaded the fee challan from the quota portal, paid the prescribed college fee at Bank of Punjab, visited the allotted college in person with the paid challan and original documents, and had the signed Joining Report uploaded by the college so the portal status reads JOINED. Miss any step and the seat is lost to the next candidate. If you are reading this before 3 December, check your name first and read the rest afterwards.",
+        ],
+        list: [
+          "List published: Friday 27 November 2026 on uhs.edu.pk (list page: uhs.edu.pk/1stselectionlistquotambbs2026.php).",
+          "Candidates selected: 214 across 7 quota categories.",
+          "Fee and joining deadline: Thursday 3 December 2026, 5:00 PM (three working days).",
+          "2nd selection/upgradation list: Friday 4 December 2026. 3rd list: Thursday 10 December 2026.",
+          "MBBS classes begin: Monday 1 February 2027.",
+        ],
+      },
+      {
+        heading: "Who got in: the 214, category by category",
+        paragraphs: [
+          "Quota selection happens inside each category, never across categories — a Gilgit-Baltistan candidate competes only with Gilgit-Baltistan candidates. The counts below match the seat split in the UHS quota notice exactly, and the highest aggregate in each category is counted from the official list published on 27 November. Read your own category's row, not the overall range: the highest aggregate on the whole list was 97.5030% (ICT) and the lowest was 83.7646% (Balochistan Goodwill), but those two numbers describe different competitions.",
+        ],
+        list: [
+          "Islamabad Capital Territory (ICT): 26 selected — highest aggregate 97.5030%.",
+          "Azad Jammu and Kashmir (AJK): 36 selected — highest 97.2889%.",
+          "Gilgit-Baltistan (GB): 55 selected — highest 96.4657%.",
+          "Ex-FATA (goodwill seats): 21 selected — highest 94.6960%.",
+          "Ex-FATA (HEC scholarship scheme): 28 selected — highest 94.4253%.",
+          "Balochistan (goodwill seats): 20 selected — highest 91.9909%; lowest on the full list, 83.7646%, sits in this category.",
+          "Balochistan (HEC scholarship scheme): 28 selected — highest 91.9273%.",
+          "Total: 214 candidates. Allotted colleges span Punjab's public medical colleges, including King Edward Medical University and Allama Iqbal Medical College in Lahore, Rawalpindi Medical College, and colleges in Multan, Faisalabad, Bahawalpur, Sialkot, Gujranwala, Sahiwal, Sargodha, Dera Ghazi Khan, Rahim Yar Khan, Gujrat and Narowal.",
+        ],
+      },
+      {
+        heading: "How to check your name",
+        paragraphs: [
+          "Check on the official list page only: uhs.edu.pk/1stselectionlistquotambbs2026.php carries the full college-wise list, also linked from the UHS homepage's public notices. Search by your name and by your application ID — the list shows serial number, quota seat number, ID, name, aggregate, date of birth, district, assigned college and quota category. Names repeat across 214 rows, so confirm the ID and district match yours before celebrating or worrying.",
+          "Then log in at quotambbs.uhs.edu.pk/login with your registered email or CNIC and password. The portal account is where your fee challan and Joining Report live, and it is the account whose status must change to JOINED. A screenshot circulating in a group chat proves nothing; your portal status and the college's upload are what count. Note your assigned college and category exactly as printed — you will need both at the bank and at the college.",
+        ],
+      },
+      {
+        heading: "Fee and joining: the exact steps before 3 December, 5:00 PM",
+        paragraphs: [
+          "The UHS notice lays out a fixed sequence, and the order matters because each step feeds the next. Do not pay anyone who contacts you privately, do not pay a figure from social media, and do not leave the college visit for the last afternoon — the college must still upload your Joining Report before 5:00 PM.",
+        ],
+        list: [
+          "Step 1: Log in at quotambbs.uhs.edu.pk/login and download your Fee Challan.",
+          "Step 2: Pay the prescribed college fee and applicable dues — the amount printed on your challan — at the nearest Bank of Punjab branch, by Thursday 3 December 2026, 5:00 PM.",
+          "Step 3: Visit your allotted college in person by the same deadline, carrying the paid challan and all your original academic documents.",
+          "Step 4: Complete the college's document verification and any other formalities the college requires.",
+          "Step 5: Download the Joining Report from the UHS portal, fill it in, and get it signed by yourself and by the college's authorised representative.",
+          "Step 6: Submit the signed Joining Report to the college. The college uploads it on the UHS portal and updates your status to JOINED. Paying the fee alone is not enough — confirm the JOINED status before you leave.",
+        ],
+      },
+      {
+        heading: "How much is the fee? The honest answer",
+        paragraphs: [
+          "The notice does not print one fee figure, because there is not one: the fee is the prescribed college fee and other applicable dues for your allotted college, printed on your own challan. Pay exactly that amount, at Bank of Punjab, against that challan — nothing else. For scale only: Punjab's notified public-sector tuition for session 2026-27 is Rs 50,000 per year (Punjab MBBS/BDS Admission Policy notified 14 October 2026), but your challan total, which can include other applicable dues, is the binding figure, and it is the only figure you should pay.",
+          "One figure to ignore completely: Rs 600,000. That was the token deposit for private-sector MBBS admissions — a different track, different colleges, different portal. Quota seats sit in public colleges and do not carry the private deposit. Any person quoting you a lump sum for a quota seat outside your challan is not following the UHS notice.",
+        ],
+      },
+      {
+        heading: "Provisional means provisional: your province must verify you",
+        paragraphs: [
+          "This list carries a condition the open-merit lists do not: it is absolutely provisional and subject to verification by the respective provincial governments. Your domicile and quota eligibility are verified by your own province or region, and if verification fails, your name is excluded from the list and the next candidate on the waiting list is adjusted in. Fee payment and joining secure your seat only alongside that verification.",
+          "Practical meaning: keep your domicile, CNIC or B-Form, and every quota-category document ready and consistent — names, dates and district spellings should match across documents — and respond the same day if your provincial government, UHS or your college asks for anything. Do not assume silence means verification is done; check your portal status after joining, and keep copies of everything you submit.",
+        ],
+      },
+      {
+        heading: "Worked example: reading your aggregate against this list",
+        paragraphs: [
+          "Quota merit uses the same formula as the rest of Punjab MBBS admission: Matric 10%, FSc (Pre-Medical) 40%, MDCAT 50%, with MDCAT out of 180. Take a candidate with 1050 of 1100 in Matric (95.4545%), 1000 of 1100 in FSc (90.9091%) and 150 of 180 in MDCAT (83.3333%). Matric contributes 9.5455 points, FSc contributes 36.3636 points, MDCAT contributes 41.6667 points — aggregate 87.5758%. Against this list, 87.5758% sits inside the selected range (83.7646% to 97.5030%), which is the point of the quota track: category merit runs well below the Punjab open-merit floor of 93.2970% from the first selection list. Whether 87.5758% selects depends entirely on the category — it would be competitive in the Balochistan categories and short in ICT or AJK, judging by the category highs above.",
+          "Run it backwards for the 2nd list: with the same boards (45.9091 points already banked), reaching 90% needs 159 of 180 in MDCAT, and reaching 85% needs 141 of 180. One MDCAT mark is worth 0.2778 aggregate points — about 7.6 FSc marks. Your aggregate is fixed now; what moves between lists is the cutoff inside your category as seats vacate. Recompute your own aggregate with the calculators on this site and compare it with your list row — if the printed aggregate does not match your result cards, raise it with UHS immediately with documentary proof.",
+        ],
+        list: [
+          "Formula: Matric 10% + FSc 40% + MDCAT 50% (MDCAT out of 180).",
+          "Example: 1050/1100 + 1000/1100 + 150/180 = 87.5758% — inside this list's selected range.",
+          "Same boards: 90% needs 159/180 MDCAT; 85% needs 141/180. One MDCAT mark = 0.2778 points.",
+          "Compare only inside your own category — category highs run from 91.9273% to 97.5030%.",
+        ],
+      },
+      {
+        heading: "Name missing? The 2nd list on 4 December is your next chance",
+        paragraphs: [
+          "Missing the 1st list is not the end of the quota season. The 2nd selection and upgradation list is due Friday 4 December 2026 and the 3rd on Thursday 10 December 2026. They fill every seat left vacant after the 3 December deadline — candidates who did not pay, did not join, or were not verified by their province — and they upgrade already-selected candidates to higher-preference colleges where vacancies open. How far merit falls inside your category depends entirely on how many seats vacate, which nobody can promise in advance.",
+          "Stay ready: keep your registered mobile number and email active, keep original documents and fee arrangements prepared, and check uhs.edu.pk and your portal account around 4 December. The joining window attached to the next list will be just as short as this one, and its exact deadline will come in that list's own notice — this guide does not guess it. Also keep your parallel routes alive: NUMS displays its provisional merit list on Monday 30 November 2026 with MBBS selection on 3 December, and provincial processes run independently of the quota track.",
+        ],
+      },
+      {
+        heading: "BDS quota candidates: your calendar is different",
+        paragraphs: [
+          "Nothing in this list concerns BDS. The 38 BDS quota seats (ICT 4, AJK 3, GB 5, ex-FATA goodwill 6, Balochistan HEC 10, ex-FATA HEC 10) run about seven weeks later: applications on quotabds.uhs.edu.pk from 14 to 28 December 2026, provisional list 4 January 2027, final list 7 January 2027, first selection list Monday 18 January 2027, then 25 January and 1 February 2027, with classes from 1 March 2027. If you are a BDS quota candidate, a quiet December is expected — your preparation now is documents and the 14 December application window, not this MBBS list.",
+        ],
+      },
+      {
+        heading: "Page notes: what is verified and what is not printed",
+        paragraphs: [
+          "Verified from the official UHS list and notice dated 27 November 2026 (list page verified live 28 November 2026, with the notice read in full): 214 candidates selected; the seven category counts (AJK 36, GB 55, Balochistan Goodwill 20, Ex-FATA 21, HEC Balochistan 28, HEC Ex-FATA 28, ICT 26); fee and joining deadline Thursday 3 December 2026, 5:00 PM; challan from quotambbs.uhs.edu.pk/login, fee at Bank of Punjab, college visit in person with paid challan and original documents, Joining Report signed and uploaded by the college, status JOINED; list provisional and subject to verification by respective provincial governments. Category highest aggregates and the overall highest (97.5030%) and lowest (83.7646%) are counted from the official list. The 2nd list (4 December), 3rd list (10 December) and classes (1 February 2027) come from the UHS admission schedule, which UHS states can change on PM&DC or Punjab government directions.",
+          "Not printed, because UHS has not published it: your exact fee amount (it is on your challan — no single figure exists); per-category lowest aggregates beyond the overall lowest; the fee and joining deadlines for the 2nd and 3rd lists (they will come in those lists' notices); and any prediction of how far merit will fall on 4 December. If any figure on this page ever conflicts with the official list, your portal account or your college, the official source governs — confirm your name, college, fee and joining instructions there before paying.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "When was the UHS quota 1st selection list published?",
+        answer: "Friday 27 November 2026, on the official UHS website. The list page is uhs.edu.pk/1stselectionlistquotambbs2026.php, and your fee challan and Joining Report are in your account at quotambbs.uhs.edu.pk.",
+      },
+      {
+        question: "How many candidates were selected, and in which categories?",
+        answer: "214 candidates: AJK 36, Gilgit-Baltistan 55, Balochistan Goodwill 20, Ex-FATA goodwill 21, HEC Balochistan 28, HEC Ex-FATA 28 and ICT 26. Selection is inside each category only — compare your aggregate with your own category, not the whole list.",
+      },
+      {
+        question: "What is the fee and joining deadline?",
+        answer: "Thursday 3 December 2026 at 5:00 PM — three working days from the list. By then: challan downloaded from the portal, fee paid at Bank of Punjab, college visited in person with paid challan and original documents, and Joining Report signed and submitted so your status becomes JOINED.",
+      },
+      {
+        question: "How much fee do I pay for a quota seat?",
+        answer: "Exactly the prescribed college fee and applicable dues printed on your own challan — it varies by college, so no single figure is printed here. It is not the Rs 600,000 private-sector deposit; that belongs to a different track. Punjab public tuition is notified at Rs 50,000 per year, but your challan total is binding.",
+      },
+      {
+        question: "Is paying the fee enough to confirm my seat?",
+        answer: "No. Two more things must happen: the college must upload your signed Joining Report and mark your portal status JOINED, and your provincial government must verify your quota eligibility. The list is provisional and subject to that verification — non-verification means exclusion, with the next waiting candidate adjusted in.",
+      },
+      {
+        question: "How do I check the list and my status?",
+        answer: "Open uhs.edu.pk/1stselectionlistquotambbs2026.php and search by name and application ID; the row shows your aggregate, district, assigned college and category. Then log in at quotambbs.uhs.edu.pk/login for your challan, Joining Report and JOINED status. Group-chat screenshots are not proof — the portal is.",
+      },
+      {
+        question: "My name is not on the 1st list — am I out?",
+        answer: "No. The 2nd selection/upgradation list is due Friday 4 December 2026 and the 3rd on Thursday 10 December 2026. They fill seats vacated by non-payment, non-joining or failed verification, and upgrade selected candidates. Keep documents and fee ready — the next joining window will be equally short, with its deadline in that list's notice.",
+      },
+      {
+        question: "When do classes start, and what about BDS quota seats?",
+        answer: "MBBS classes begin Monday 1 February 2027. BDS quota seats run later: applications 14–28 December 2026 on quotabds.uhs.edu.pk, provisional list 4 January 2027, final list 7 January, first selection list 18 January 2027, classes from 1 March 2027.",
+      },
+    ],
+    relatedCalculators: ["kemu", "duhs", "nums"],
+  },
 ];

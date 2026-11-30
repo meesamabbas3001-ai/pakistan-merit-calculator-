@@ -26,7 +26,7 @@ export const BLOG_POSTS_PART10: BlogPost[] = [
         heading: "The full private-sector schedule, start to finish",
         paragraphs: [
           "Here is the complete timetable for the private track, as printed in the official notice. If you are reading this after 24 November, the dates before it are history — but they explain exactly what has already happened to your application.",
-          "One track runs on a different calendar and must not be confused with this one: the HEC project reserved seats for Balochistan and erstwhile FATA candidates, advertised in The News on 16 November 2026, take applications 16–24 November, display a provisional list on 26 November, take objections 27–28 November, display a final list on 1 December, and place candidates on 7 December. If you applied under that project, follow its dates, not the private-track dates above.",
+          "One track runs on a different calendar and must not be confused with this one: the HEC project reserved seats for Balochistan and erstwhile FATA candidates, advertised in The News on 16 November 2026 — note that KMU revised this track's schedule by corrigendum (Adv 79/2026, 28 November 2026): applications now close on 4 December, the provisional list displays on 8 December, objections run 9–11 December, the final list displays on 15 December, and placement is on 18 December, with all other terms unchanged. If you applied under that project, follow the revised dates, not the private-track dates above.",
         ],
         list: [
           "Admission form available on caspr.kmu.edu.pk — 6 October 2026",
