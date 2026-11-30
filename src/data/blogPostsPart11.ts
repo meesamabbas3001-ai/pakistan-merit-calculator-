@@ -451,4 +451,162 @@ export const BLOG_POSTS_PART11: BlogPost[] = [
     ],
     relatedCalculators: ["kemu", "duhs", "nums"],
   },
+  {
+    slug: "kmu-fata-balochistan-hec-seats-2026",
+    image: "/blog/kmu-fata-balochistan-hec-seats-2026.svg",
+    imageAlt: "KMU FATA and Balochistan HEC project seats 2026 illustration — revised dates, apply by Friday 4 December, provisional list 8 December",
+    title: "KMU FATA & Balochistan HEC Project Seats 2026: Revised Dates (Apply by 4 December), Eligibility & How to Apply",
+    description:
+      "KMU has revised the MBBS/BDS schedule for HEC project reserved seats for Balochistan and erstwhile FATA candidates (Corrigendum Adv 79/2026): apply online by Friday 4 December 2026, provisional list 8 December, objections 9-11 December, final list 15 December, placement 18 December. Eligibility, merit formula, how to apply on cas.kmu.edu.pk, and the separate HEC scholarship explained.",
+    category: "Guides",
+    date: "November 2026",
+    readTime: "8 min read",
+    intro:
+      "If you hold a domicile of Balochistan or the erstwhile FATA (now the merged districts of Khyber Pakhtunkhwa) and you want an MBBS or BDS seat in a public medical or dental college of Khyber Pakhtunkhwa, read this before anything else: the dates you saw in November are dead. Khyber Medical University (KMU), Peshawar — the admitting university for Khyber Pakhtunkhwa — has issued Corrigendum Adv 79/2026 revising the admission schedule for the HEC project reserved seats for session 2026-27. Applications now close on Friday 4 December 2026, the provisional merit list displays on Tuesday 8 December, objections run from 9 to 11 December, the final merit list displays on Tuesday 15 December, and placement of candidates is on Friday 18 December 2026. All other terms of the original notice (Adv 68/2026, published in The News on 16 November 2026) remain unchanged. This guide explains what these seats are, who can apply, the exact online application steps on cas.kmu.edu.pk, how your merit is calculated with a worked example, how the 50:50 Balochistan-FATA seat split works, what each December list means, and the one confusion that costs candidates their seats every year: the HEC scholarship is a separate application and does not get you admitted. Dates and rules below come from the KMU admission notice and corrigendum; anything KMU has not published — closing merits, your exact challan amount — is stated as unpublished instead of guessed.",
+    sections: [
+      {
+        heading: "The revised schedule: old dates are cancelled, these five dates count",
+        paragraphs: [
+          "The original admission notice (Adv 68/2026) opened applications on 16 November 2026 and closed them on 24 November, with the provisional list on 26 November and placement on 7 December. Corrigendum Adv 79/2026, issued at the end of November 2026 and posted by KMU on its official channels, replaces that calendar in full. If a screenshot, video or group message still shows the November dates, it is showing a cancelled schedule — do not plan around it.",
+          "The practical effect is a second chance: candidates who missed the 24 November deadline can still apply until Friday 4 December 2026. But the window is short and everything after it moves in days, not weeks. Apply now, then watch the portal for the list dates below.",
+        ],
+        list: [
+          "Last date for submission of application forms: Friday 4 December 2026 (online at cas.kmu.edu.pk).",
+          "Display of provisional merit list: Tuesday 8 December 2026.",
+          "Online submission of objections on the provisional list: Wednesday 9 to Friday 11 December 2026.",
+          "Display of final merit list: Tuesday 15 December 2026.",
+          "Placement of candidates: Friday 18 December 2026.",
+          "Reference: original notice Adv 68/2026 (The News, 16 November 2026), revised by Corrigendum Adv 79/2026. All other terms unchanged.",
+        ],
+      },
+      {
+        heading: "What these seats actually are — and what they are not",
+        paragraphs: [
+          "These are reserved MBBS and BDS seats in the public-sector medical and dental colleges of Khyber Pakhtunkhwa, set aside under the HEC project titled Provision of Higher Education Opportunities for the Students of Balochistan and FATA. KMU runs the admission as the admitting university of the province: it takes your application, builds the merit list, and places selected candidates into KP public colleges. You are competing only against other Balochistan and erstwhile FATA domicile holders for these project seats — not against the whole of Khyber Pakhtunkhwa.",
+          "Three things these seats are not. First, they are not the regular KP open-merit admission, which ran on its own earlier calendar on the same portal. Second, they are not the Punjab quota seats administered by UHS Lahore, which have their own categories and portals. Third — and most important — admission to a seat and the HEC scholarship money are two separate processes run by two different bodies. KMU decides who gets a seat; HEC decides who gets funding. A section below explains how to handle both without mixing them up.",
+        ],
+      },
+      {
+        heading: "Who can apply: domicile, 60% in FSc, and your MDCAT",
+        paragraphs: [
+          "Eligibility is narrow and domicile-based. You must hold a domicile of erstwhile FATA or Balochistan. Your Higher Secondary School Certificate (FSc Pre-Medical) or equivalent must be at least 60%. And you must have passed the MDCAT of 2024, 2025 or 2026 with at least 55% marks for MBBS or at least 50% marks for BDS. All three conditions apply together — a high MDCAT does not compensate for an FSc below 60%, and no aggregate compensates for a domicile from another province.",
+          "Two paperwork details decide real applications. Candidates from erstwhile FATA must submit the Institute Location Certificate in the specimen format available on the KMU admission website — download the specimen from the portal, get it completed as directed, and upload it with your application. And before you fill anything, read the IN and OUT category explanation on the portal carefully and select the category that matches your schooling and domicile; a wrong category is the kind of error the objection window exists to fix, but it is far better never to make it.",
+        ],
+        list: [
+          "Domicile: erstwhile FATA or Balochistan (mandatory, no exceptions in the notice).",
+          "FSc Pre-Medical / HSSC or equivalent: minimum 60%.",
+          "MDCAT 2024, 2025 or 2026: minimum 55% for MBBS, minimum 50% for BDS.",
+          "Erstwhile FATA applicants: Institute Location Certificate per the KMU specimen on the admission website.",
+          "Read the IN / OUT category instructions on cas.kmu.edu.pk before submitting.",
+        ],
+      },
+      {
+        heading: "How to apply: online only, on cas.kmu.edu.pk, by 4 December",
+        paragraphs: [
+          "Applications are submitted online only at cas.kmu.edu.pk — KMU's Centralized Admission System. Create your account, complete your profile with your academic record, select your programme and college preferences in your true order of choice, preview everything, and submit before the deadline. Applications delivered by hand, by post or by courier are not accepted; the notice is explicit on this, so do not travel to Peshawar with a paper form.",
+          "After submission the portal generates your fee challan; pay the amount printed on your own challan through the channel the portal directs, and keep the paid challan and your submission confirmation safe — you may need both at placement. This page deliberately does not print a challan amount: KMU's notice routes you to the portal challan, and the figure on your challan is the only binding one. If any person quotes you a different amount or offers to process your application privately, ignore them and use the portal. Finally, do not wait for 4 December: portal traffic peaks on the last day, and a half-finished application at midnight is a rejected one. If the project category or your domicile does not display correctly in your account, contact the KMU admission helpdesk through the details on the portal (KMU, KMU Road, Phase 5, Hayatabad, Peshawar; phone 091-9217703; www.kmu.edu.pk) while there is still time to fix it.",
+        ],
+        list: [
+          "Step 1: Go to cas.kmu.edu.pk and create your account with your own CNIC and contact details.",
+          "Step 2: Complete your profile — SSC, HSSC and MDCAT marks exactly as on your result cards.",
+          "Step 3: Select the HEC project (Balochistan / erstwhile FATA) category and read the IN / OUT instructions.",
+          "Step 4: Enter college preferences in your real order — placement follows this order on merit.",
+          "Step 5: Upload required documents, including the Institute Location Certificate for erstwhile FATA applicants.",
+          "Step 6: Preview, submit, download the challan, pay it as directed, and save the paid challan plus confirmation before Friday 4 December 2026.",
+        ],
+      },
+      {
+        heading: "Your merit: SSC 10%, HSSC 40%, MDCAT 50% — worked example",
+        paragraphs: [
+          "Merit for these seats is calculated exactly as in the KMU notice: Secondary School Certificate (SSC) or equivalent carries 10%, Intermediate Pre-Medical (HSSC) or equivalent carries 40%, and MDCAT carries 50%. In formula form: Aggregate = (SSC obtained ÷ SSC total × 10) + (HSSC obtained ÷ HSSC total × 40) + (MDCAT obtained ÷ 180 × 50). Note the MDCAT total: the test is out of 180, and dividing by 200 — a habit from NUMS and NET calculations — understates your aggregate badly.",
+          "Worked example: a candidate with 1050 out of 1100 in SSC, 1000 out of 1100 in HSSC, and 150 out of 180 in MDCAT. SSC contributes (1050 ÷ 1100 × 10) = 9.5455. HSSC contributes (1000 ÷ 1100 × 40) = 36.3636. MDCAT contributes (150 ÷ 180 × 50) = 41.6667. Final aggregate: 87.5758%. Run it backwards with the same board marks (45.9091 points already banked): reaching 90% needs 159 of 180 in MDCAT, and reaching 85% needs 141 of 180. One MDCAT mark is worth 50 ÷ 180 = 0.2778 aggregate points — about 7.6 FSc marks. Calculate your own figure with the merit calculators on this site before 8 December, so the provisional list holds no surprise about your own number — only about where your category closes. And honestly: no closing merit for these project seats exists yet, because no list has been published. Anyone quoting you a 2026 closing figure for this track today is inventing it.",
+        ],
+      },
+      {
+        heading: "The 50:50 split and district quota: who you are really competing with",
+        paragraphs: [
+          "Selection is strictly on merit within the prescribed district quota, and the reserved seats are distributed equally between Balochistan and erstwhile FATA candidates in a 50:50 ratio. In plain terms: a Balochistan candidate competes with Balochistan candidates for the Balochistan half, and an erstwhile FATA candidate competes within the FATA half, with district-level distribution inside each half as prescribed. The highest aggregate in one half tells you nothing about the cutoff in the other.",
+          "This is also why your college preference order deserves ten careful minutes. Placement on 18 December allots colleges in merit order following the preferences you locked in your application. Put the college you truly want first, even if you think it is a stretch — merit order protects you, because a higher preference can only help you if your merit reaches it, and the system then moves to your next choice. Listing a safe college first out of fear can cost you the college your merit had actually earned.",
+        ],
+      },
+      {
+        heading: "8, 15 and 18 December: provisional list, final list, placement",
+        paragraphs: [
+          "The provisional merit list on Tuesday 8 December 2026 is a draft built from the data you submitted — check your name, your aggregate against your result cards, your category and your domicile district the day it appears. If anything is wrong, the objection window runs online from Wednesday 9 to Friday 11 December 2026: submit your objection through the portal with documentary proof (result cards and certificates), because an objection without proof does not survive scrutiny. The final merit list on Tuesday 15 December 2026 is the corrected, binding order of merit.",
+          "Placement on Friday 18 December 2026 is when final-list candidates are allotted their colleges. Watch the portal for placement instructions and keep your original documents, domicile, paid challan and application confirmation ready — placement and the college formalities that follow it run on the documents, not on screenshots. If your name is missing from the provisional list entirely, first confirm you actually submitted (check your account status and challan), then use the objection window with proof; a missing name with a paid challan and a submission record is exactly the kind of case objections exist for.",
+        ],
+        list: [
+          "Tuesday 8 December: check the provisional list — name, aggregate, category, district.",
+          "9-11 December: online objections with documentary proof for any error.",
+          "Tuesday 15 December: final merit list — the binding merit order.",
+          "Friday 18 December: placement — college allotment; keep originals and paid challan ready.",
+        ],
+      },
+      {
+        heading: "The HEC scholarship is separate: admission first, funding second",
+        paragraphs: [
+          "Under the revised HEC procedure for the Balochistan and erstwhile FATA scholarship project (Phase-III), HEC no longer arranges admissions or placements for MBBS and BDS. Candidates now apply directly to the admitting university — for KP colleges, that is KMU through cas.kmu.edu.pk, exactly as this guide describes — and the university handles admission and placement under PMDC rules. HEC continues to provide financial assistance to merit-selected scholarship candidates, but selection for an HEC scholarship does not guarantee admission to an MBBS or BDS programme, and admission to a seat does not by itself award you the scholarship.",
+          "So treat the two as parallel tracks with separate deadlines: your KMU application (by 4 December) decides your seat, and the HEC scholarship application — reported deadline Monday 14 December 2026 — decides your funding. Confirm the scholarship details and deadline on HEC's official website (hec.gov.pk) and apply there separately if you are eligible; do not let either application wait for the other. The costliest mistake on this track is sitting out the KMU deadline while waiting for HEC to place you — HEC will not, because that is no longer its role.",
+        ],
+      },
+      {
+        heading: "Mistakes that lose these seats",
+        paragraphs: [
+          "Every year the same avoidable errors appear on reserved-seat tracks, and the revised December calendar leaves almost no room to repair them. Check yourself against this list before you submit.",
+        ],
+        list: [
+          "Following the cancelled November dates from old screenshots instead of Corrigendum Adv 79/2026.",
+          "Applying on the wrong portal or category — this track is cas.kmu.edu.pk, HEC project category; the private-college portal is a different admission.",
+          "Erstwhile FATA applicants forgetting the Institute Location Certificate, or uploading it in a format other than the KMU specimen.",
+          "Typing marks from memory instead of from result cards — the provisional list will faithfully reproduce your typo.",
+          "Ordering college preferences by fear instead of by true choice.",
+          "Waiting for HEC to arrange admission instead of applying to KMU by 4 December.",
+          "Missing the 9-11 December objection window after spotting an error on the provisional list.",
+          "Paying anyone outside the portal challan, or believing a closing merit quoted before any list exists.",
+        ],
+      },
+      {
+        heading: "What is not published yet — stated plainly",
+        paragraphs: [
+          "Honesty about gaps matters more than filling them. As of today, KMU has not published any closing merit for the 2026-27 HEC project seats — the first list arrives on 8 December, and closings will be visible only when placement is done. The per-college seat distribution for this project track is applied at placement under the prescribed quota; this page does not print a college-by-college seat table because KMU's notice does not publish one in a form we can verify here. And the application challan amount is whatever your portal challan prints — no figure is quoted on this page for the same reason.",
+          "What you can control today is fully in your hands: confirm your eligibility, calculate your aggregate with the 10/40/50 formula, submit a correct application on cas.kmu.edu.pk before Friday 4 December 2026, and then work the December calendar — list on the 8th, objections 9-11th, final list on the 15th, placement on the 18th. For the KMU admission helpdesk: Khyber Medical University, KMU Road, Phase 5, Hayatabad, Peshawar — phone 091-9217703, www.kmu.edu.pk, portal cas.kmu.edu.pk. Always confirm dates on the portal before acting; if KMU issues a further corrigendum, the portal notice overrides every guide, including this one.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the last date to apply for KMU FATA and Balochistan HEC project seats 2026?",
+        answer: "Friday 4 December 2026, online at cas.kmu.edu.pk. KMU revised the schedule through Corrigendum Adv 79/2026 — the original 24 November deadline in Adv 68/2026 no longer applies. All other terms of the original notice remain unchanged.",
+      },
+      {
+        question: "Who is eligible for these seats?",
+        answer: "Candidates domiciled in erstwhile FATA or Balochistan with at least 60% in FSc Pre-Medical (HSSC) or equivalent, and MDCAT 2024, 2025 or 2026 with at least 55% for MBBS or 50% for BDS. Erstwhile FATA applicants must also submit the Institute Location Certificate in KMU's specimen format.",
+      },
+      {
+        question: "How is merit calculated for KMU HEC project seats?",
+        answer: "SSC 10% + HSSC 40% + MDCAT 50%, with MDCAT out of 180: Aggregate = (SSC ÷ total × 10) + (HSSC ÷ total × 40) + (MDCAT ÷ 180 × 50). Example: 1050/1100, 1000/1100 and 150/180 give 87.5758%.",
+      },
+      {
+        question: "When are the merit lists and placement?",
+        answer: "Provisional merit list Tuesday 8 December 2026, online objections 9-11 December, final merit list Tuesday 15 December 2026, and placement of candidates Friday 18 December 2026 — all per Corrigendum Adv 79/2026.",
+      },
+      {
+        question: "How are the seats divided between Balochistan and FATA?",
+        answer: "Equally — a 50:50 ratio between Balochistan and erstwhile FATA candidates, with selection strictly on merit within the prescribed district quota. You compete inside your own half and district distribution, not against the other region.",
+      },
+      {
+        question: "Does the HEC scholarship guarantee my admission?",
+        answer: "No. Under HEC's revised procedure, universities handle admission and placement; HEC provides financial assistance to selected scholarship candidates. Scholarship selection does not guarantee an MBBS/BDS seat, and a seat does not automatically award the scholarship. Apply to KMU by 4 December for admission and to HEC separately for funding (reported deadline 14 December 2026 — confirm on hec.gov.pk).",
+      },
+      {
+        question: "Can I submit my application by hand or courier?",
+        answer: "No. Applications are online only at cas.kmu.edu.pk; hand-delivered, posted or couriered applications are not accepted. After submitting, pay the amount printed on your portal challan and keep the paid challan safe.",
+      },
+      {
+        question: "What is the closing merit for these seats in 2026?",
+        answer: "It does not exist yet. No list has been published — the provisional list arrives 8 December 2026 and placement is 18 December. Any closing figure quoted before then is invented. Calculate your own 10/40/50 aggregate and compare it with your category when the lists appear.",
+      },
+    ],
+    relatedCalculators: ["kemu", "duhs", "nums"],
+  },
 ];
