@@ -609,4 +609,119 @@ export const BLOG_POSTS_PART11: BlogPost[] = [
     ],
     relatedCalculators: ["kemu", "duhs", "nums"],
   },
+  {
+    slug: "kmu-second-placement-round-2026",
+    image: "/blog/kmu-second-placement-round-2026.svg",
+    imageAlt: "KMU 2nd placement round 2026 illustration — 1 to 4 December, public-sector MBBS and BDS, cas.kmu.edu.pk",
+    title: "KMU 2nd Placement Round 2026 (1–4 December): Who Is Called, Vacant Seats, Fee & Documents Guide",
+    description:
+      "The KMU 2nd placement round for public-sector MBBS/BDS runs Tuesday 1 to Friday 4 December 2026 at KMU Peshawar — Open Merit, General Self Finance, KIMS/KIDS and OPF on Dec 1–3, Foreign Self Finance on Dec 4. Who is called, how vacant seats work, the 3-day fee rule, documents to carry, and what happens in the 3rd round.",
+    category: "Guides",
+    date: "December 2026",
+    readTime: "7 min read",
+    intro:
+      "Tuesday 1 December 2026 is day one of the second placement round for public-sector MBBS and BDS admissions in Khyber Pakhtunkhwa. Khyber Medical University (KMU), Peshawar — the admitting university for all public medical and dental colleges in KP — published the 2nd Round centralized admission schedule and the vacant-seat summary on Monday 30 November, and placement interviews now run from 1 to 4 December at KMU, starting 9:00 AM each day. This round exists for one reason: seats fell vacant after the first placement (16–21 November) because some selected candidates did not deposit the fee, withdrew, or took a seat elsewhere. If your name is on the KMU final merit list but you were not placed in November — or you were placed lower than your preference — this is your round. This guide explains who is called on which day, how to check the vacant seats in your category, what documents to carry, the three-working-day fee rule, and what the third round (15–17 December) means if you still miss out. Every date below comes from KMU's official 2nd Round notice as published on its portal and official pages. Where KMU's notice gives a range rather than a day-wise split, this page says so instead of inventing one.",
+    sections: [
+      {
+        heading: "The 2nd round schedule: 1–4 December, 9:00 AM at KMU",
+        paragraphs: [
+          "KMU's Centralized Admission Schedule for First Year MBBS/BDS Session 2026-27 (2nd Round) covers public-sector medical and dental colleges of Khyber Pakhtunkhwa, including KMU-IMS and KMU-KIDS Kohat. Placement and admission interviews are held at KMU Peshawar, and every day starts at 9:00 AM. Report on your category day with your original documents — arriving on the wrong day is the most common way candidates lose a vacant seat they had actually earned.",
+        ],
+        list: [
+          "Tuesday 1 to Thursday 3 December 2026: Open Merit, General Self Finance, KIMS/KIDS and OPF categories — candidates are called in aggregate order (the notice band runs from 95.3950 down to 93.2929).",
+          "Friday 4 December 2026: Foreign Self Finance candidates.",
+          "Venue and time: KMU Peshawar, 9:00 AM sharp each day, per the official notice signed by the Chairman, Provincial Admission Committee KP / Vice Chancellor, KMU.",
+          "Before you travel: KMU displayed the day-wise aggregate schedule and the vacant-seat summary on Monday 30 November on the Centralized Admission Portal (cas.kmu.edu.pk) and its official Facebook page — check both for your exact day and your category seats.",
+        ],
+      },
+      {
+        heading: "Who is called in the 2nd round — and who is not",
+        paragraphs: [
+          "The 2nd round is only for candidates already on KMU's final merit list for public-sector MBBS/BDS 2026-27 who remain unplaced, or who are eligible for upgradation to a higher-preference college where a seat has fallen vacant. There is no fresh application for this round: if you never applied through cas.kmu.edu.pk in the original window (forms were available from 29 September, with the last date 21 October 2026), you cannot enter now. New applicants have separate tracks — for example, the KMU HEC project seats for erstwhile FATA and Balochistan candidates (apply by Friday 4 December) run on their own schedule and are covered in our dedicated guide linked below.",
+          "Within each category, candidates are called strictly in merit order. The aggregate band in the 2nd Round notice — 95.3950 down to 93.2929 for the December 1–3 categories — tells you roughly where the calling list sits, but it is a band, not a promise: your exact day depends on where your aggregate falls in the day-wise schedule KMU displayed on 30 November. If your aggregate is below the called band, do not lose hope yet — the third round on vacant seats is scheduled for 15–17 December, and seats keep falling vacant as candidates shift between colleges and tracks.",
+        ],
+      },
+      {
+        heading: "Vacant seats: how to check yours before you travel",
+        paragraphs: [
+          "A vacant seat is simply a seat that was allotted in the first placement but never confirmed — the candidate did not pay the fee within three working days, withdrew in writing, or was upgraded elsewhere. KMU published a Vacant Seat Summary for Round-2 interviews on 30 November, listing seats by college and category (Open Merit and General Self Finance for MBBS and BDS, plus reciprocal seats). The summary is on cas.kmu.edu.pk and KMU's official Facebook page.",
+          "This page deliberately does not print a college-by-college vacant-seat table. The summary was published as an official notice image, and seat counts change as candidates confirm or withdraw during the round itself — a copied number can be wrong by the time you read it. The only reliable count is the live one: open the portal, find your programme (MBBS or BDS) and your category, and note the vacant seats in the colleges you prefer. Then check again on the morning of your interview day, because seats filled on December 1 and 2 will not be there on December 3.",
+        ],
+        list: [
+          "Check cas.kmu.edu.pk and KMU's official Facebook page for the Round-2 vacant-seat summary (displayed 30 November).",
+          "Note vacant seats only in your own category — Open Merit seats cannot be taken by a General Self Finance candidate and vice versa.",
+          "Re-check on your interview morning: the summary moves as earlier candidates confirm seats.",
+          "If your preferred college shows zero vacant seats in your category, still attend if you are called — upgradation chains during the round can open a seat the same day.",
+        ],
+      },
+      {
+        heading: "Check your aggregate before your day: the 10/40/50 formula",
+        paragraphs: [
+          "KMU calculates merit as SSC (Matric) 10% + HSSC (FSc Pre-Medical) 40% + MDCAT 50%, with MDCAT scored out of 180: Aggregate = (SSC obtained ÷ SSC total × 10) + (HSSC obtained ÷ HSSC total × 40) + (MDCAT obtained ÷ 180 × 50). This is the same aggregate printed against your name on the final merit list — verify it yourself before your interview day so you know exactly where you stand in the calling order.",
+          "Worked example inside the 2nd-round band: a candidate with 1070/1100 in Matric, 1050/1100 in FSc and 168/180 in MDCAT gets (1070 ÷ 1100 × 10) = 9.7273, plus (1050 ÷ 1100 × 40) = 38.1818, plus (168 ÷ 180 × 50) = 46.6667 — a final aggregate of 94.5758%. That sits comfortably inside the December 1–3 calling band of 95.3950 to 93.2929. Working backwards: with those same board marks, reaching 94% needs (94 − 47.9091) ÷ 50 × 180 = 166 MDCAT marks, and every single MDCAT mark is worth 50 ÷ 180 = 0.2778 aggregate points. Use the KMU calculator linked below to run your own numbers in seconds.",
+        ],
+      },
+      {
+        heading: "Documents to carry and the three-working-day fee rule",
+        paragraphs: [
+          "KMU's notice is explicit: report to KMU on your interview date with your original documents. Carry the complete original set — Matric and FSc certificates (or IBCC equivalence for A-Level candidates), MDCAT result card, domicile certificate, CNIC or B-Form with guardian CNIC, and recent photographs — exactly as listed in your application instructions. Photocopies alone will not confirm a seat; placement is verified against originals on the spot.",
+          "Once a seat is allotted to you in the 2nd round, the clock starts: deposit the fee through the bank challan within three working days, as KMU's notice directs. This is the same rule that created these vacant seats in the first place — first-round candidates who missed the three-day window lost their seats, and those seats are now being re-allotted. If you are allotted a seat on December 2, count three working days from allotment, pay, and keep the paid challan safe. Do not wait for a better college in the third round while sitting on an unpaid second-round seat: an unpaid seat is cancelled, and there is no guarantee the same college will have a vacancy on 15 December.",
+        ],
+        list: [
+          "Original Matric and FSc certificates (or IBCC equivalence), MDCAT result card, domicile, CNIC/B-Form, photographs.",
+          "Fee by bank challan within three working days of allotment — the amount is whatever your challan prints; this page quotes no fee figure because KMU's notice does not print one.",
+          "After fee payment, complete joining formalities at your allotted college as directed at placement.",
+          "Keep every receipt: paid challan, placement slip and college joining letter.",
+        ],
+      },
+      {
+        heading: "If your name is still not placed: the 3rd round (15–17 December) and other tracks",
+        paragraphs: [
+          "Missing the 2nd round is not the end of the season. KMU's admission schedule carries a third round of placement on all vacant seats from Tuesday 15 to Thursday 17 December 2026. Seats continue to fall vacant between rounds — candidates upgrade, withdraw, or move to private colleges — so a candidate just below the December 1–3 band still has a real chance, especially in BDS and in colleges outside Peshawar. Watch cas.kmu.edu.pk for the third-round notice and vacant-seat summary in the days before 15 December, and confirm the dates on the portal, because KMU can revise schedules by corrigendum.",
+          "Keep your parallel tracks alive as well. KMU's private-sector placement runs 8–12 December on caspr.kmu.edu.pk for candidates who applied there. Punjab's UHS quota track has its own December dates, and the NUMS MBBS/BDS lists are moving on their own calendar — our guides to each are linked below. What you must not do is pay a non-refundable fee somewhere out of panic before your KMU rounds are finished: work the December calendar in order — 2nd round 1–4 December, private placement 8–12 December, 3rd round 15–17 December — and decide with full information at each step.",
+        ],
+      },
+      {
+        heading: "What this page does not claim — read before you act",
+        paragraphs: [
+          "Three honest limits. First, the day-wise aggregate split inside December 1–3 (which band is called on which exact day) was displayed by KMU on the portal and Facebook page on 30 November as a notice image; this page reports the overall band (95.3950 to 93.2929) and directs you to the portal for your day rather than guessing a split that could send you to Peshawar on the wrong morning. Second, no college-by-college vacant-seat numbers are printed here, for the reason explained above — the live portal summary is the only trustworthy count. Third, no closing merit for the 2nd round exists until the round finishes; any figure quoted before 4 December is invented. For the KMU admission helpdesk: Khyber Medical University, KMU Road, Phase 5, Hayatabad, Peshawar — phone 091-9217703, www.kmu.edu.pk, portal cas.kmu.edu.pk. Always confirm dates on the portal before travelling; if KMU issues a corrigendum, the portal notice overrides every guide, including this one.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "When is the KMU 2nd placement round 2026?",
+        answer: "Tuesday 1 to Friday 4 December 2026 at KMU Peshawar, starting 9:00 AM daily. Open Merit, General Self Finance, KIMS/KIDS and OPF categories are called December 1–3; Foreign Self Finance on December 4, per KMU's official 2nd Round notice.",
+      },
+      {
+        question: "Who can attend the KMU 2nd round?",
+        answer: "Only candidates already on KMU's final merit list for public-sector MBBS/BDS 2026-27 who are unplaced or eligible for upgradation. There is no fresh application for this round — the original application window closed 21 October 2026.",
+      },
+      {
+        question: "What aggregate is being called in the 2nd round?",
+        answer: "KMU's notice band for the December 1–3 categories runs from 95.3950 down to 93.2929. Your exact day depends on the day-wise schedule KMU displayed on cas.kmu.edu.pk on 30 November — check the portal for your band before travelling.",
+      },
+      {
+        question: "How do I check vacant seats for Round 2?",
+        answer: "KMU displayed the Vacant Seat Summary for Round-2 on 30 November on cas.kmu.edu.pk and its official Facebook page, by college and category. Check your own category only, and re-check on your interview morning because seats fill during the round.",
+      },
+      {
+        question: "What documents should I bring to KMU placement?",
+        answer: "Original documents: Matric and FSc certificates (or IBCC equivalence), MDCAT result card, domicile certificate, CNIC or B-Form with guardian CNIC, and photographs. KMU verifies originals at placement — photocopies alone do not confirm a seat.",
+      },
+      {
+        question: "How much time do I get to pay the fee after allotment?",
+        answer: "Three working days from allotment, by bank challan, per KMU's notice. Missing the window cancels the seat — that is exactly how the current vacant seats were created. The fee amount is whatever your challan prints.",
+      },
+      {
+        question: "What if I am not placed in the 2nd round?",
+        answer: "The third round on all vacant seats is scheduled for 15–17 December 2026. Seats keep falling vacant between rounds, so stay on the portal watch. KMU private-sector placement (8–12 December, caspr.kmu.edu.pk) is a separate parallel track if you applied there.",
+      },
+      {
+        question: "How is KMU merit calculated?",
+        answer: "SSC 10% + HSSC 40% + MDCAT 50% (MDCAT out of 180): Aggregate = (SSC ÷ total × 10) + (HSSC ÷ total × 40) + (MDCAT ÷ 180 × 50). Example: 1070/1100, 1050/1100 and 168/180 give 94.5758%.",
+      },
+    ],
+    relatedCalculators: ["kemu", "duhs", "nums"],
+  },
 ];

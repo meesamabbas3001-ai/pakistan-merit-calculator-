@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1e3a"/>
+      <stop offset="0.55" stop-color="#123a6d"/>
+      <stop offset="1" stop-color="#0e5a6d"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="90" r="180" fill="#2dd4bf" opacity="0.12"/>
+  <circle cx="90" cy="560" r="200" fill="#38bdf8" opacity="0.10"/>
+  <text x="70" y="105" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#7dd3fc" letter-spacing="3">KMU PESHAWAR · SESSION 2026-27</text>
+  <text x="70" y="185" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">KMU 2nd Placement</text>
+  <text x="70" y="258" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">Round 2026</text>
+  <text x="70" y="322" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#dbeafe">Public-sector MBBS &amp; BDS — who is called,</text>
+  <text x="70" y="362" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#dbeafe">vacant seats, fee &amp; documents</text>
+  <rect x="70" y="405" width="330" height="62" rx="31" fill="#f59e0b"/>
+  <text x="235" y="447" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#1f2937">1–4 DECEMBER</text>
+  <rect x="420" y="405" width="360" height="62" rx="31" fill="#ffffff" opacity="0.15"/>
+  <text x="600" y="447" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">STARTS 9:00 AM</text>
+  <rect x="800" y="405" width="330" height="62" rx="31" fill="#ffffff" opacity="0.15"/>
+  <text x="965" y="447" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">cas.kmu.edu.pk</text>
+  <rect x="70" y="500" width="1060" height="72" rx="16" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.25"/>
+  <text x="600" y="532" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#e0f2fe">Open Merit · General Self Finance · KIMS / KIDS · OPF — Dec 1–3</text>
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#a5f3fc">Foreign Self Finance — Dec 4 · Check your day-wise aggregate on the portal</text>
+</svg>
