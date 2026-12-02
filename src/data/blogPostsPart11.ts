@@ -724,4 +724,107 @@ export const BLOG_POSTS_PART11: BlogPost[] = [
     ],
     relatedCalculators: ["kemu", "duhs", "nums"],
   },
+  {
+    slug: "how-to-calculate-comsats-aggregate",
+    image: "/blog/how-to-calculate-comsats-aggregate.svg",
+    imageAlt: "COMSATS aggregate formula illustration — Matric 10%, Intermediate 40%, entry test 50%, Spring 2027 admissions open",
+    title: "How to Calculate COMSATS Aggregate 2026: Official Formula, Worked Example & Spring 2027 Dates",
+    description:
+      "COMSATS merit = Matric 10% + Intermediate 40% + entry test 50%. The official CUI formula explained with a worked example, result-awaiting and A-Level rules, CUI-CBT vs NTS NAT, and the verified Spring 2027 dates — Islamabad closes Friday 18 December 2026, Lahore Monday 4 January 2027.",
+    category: "Guides",
+    date: "December 2026",
+    readTime: "8 min read",
+    intro:
+      "COMSATS University Islamabad (CUI) runs merit-based admissions twice a year across seven campuses, and Spring 2027 applications are open right now. Before you apply, you need one number: your aggregate. This guide shows you the official CUI merit formula exactly as the university publishes it, works through the arithmetic step by step, explains the result-awaiting and A-Level cases, and gives you the Spring 2027 dates we verified on the official Islamabad and Lahore campus pages on 2 December 2026. Where a figure could not be verified on an official page — the other campuses' exact last dates, fees, and closing merits — this page says so plainly instead of guessing, because a wrong date or an invented closing can cost you a seat.",
+    sections: [
+      {
+        heading: "The official COMSATS merit formula",
+        paragraphs: [
+          "COMSATS calculates undergraduate merit in two steps, as set out in the university's Admission Merit Calculation Formula notification (Registrar Secretariat, 7 December 2020, effective from Spring 2021 admissions across the CUI system). Step one is your Past Academic Score, called PAS: PAS = (Matric/O-Level percentage × 20) + (HSSC percentage × 80). Step two combines PAS with your test score: Merit = (PAS percentage × 50) + (Entry Test/NTS percentage × 50). This applies to all undergraduate programmes, including Engineering, except the Faculty of Architecture and Design, which has its own formula explained below.",
+          "Unpacked into the form students actually use, the same formula is: Aggregate = (Matric obtained ÷ Matric total × 10) + (Intermediate obtained ÷ Intermediate total × 40) + (Test obtained ÷ 100 × 50). In plain words: Matric counts 10%, Intermediate counts 40%, and the entry test counts 50%. The test is scored out of 100, and it carries half your merit — more than Matric and Intermediate combined. That single fact should decide where you spend your preparation time.",
+        ],
+      },
+      {
+        heading: "Worked example: calculate your COMSATS aggregate step by step",
+        paragraphs: [
+          "Take a student with 1000/1100 in Matric, 950/1100 in Intermediate, and 72/100 in the entry test. Matric contributes (1000 ÷ 1100 × 10) = 9.0909. Intermediate contributes (950 ÷ 1100 × 40) = 34.5455. The test contributes (72 ÷ 100 × 50) = 36.0000. Final aggregate: 79.6364%. You can check it through the official two-step route as well: PAS = (90.9091 × 0.20) + (86.3636 × 0.80) = 87.2727, and Merit = (87.2727 × 0.50) + (72 × 0.50) = 79.6364. Both routes give the identical number, as they must.",
+          "Now run the formula backwards to set a target, which is how serious applicants use it. Suppose this student wants an 85% aggregate. The boards already supply 43.6364 points through the PAS half, so the test must supply 85 − 43.6364 = 41.3636 points. That means a test percentage of 41.3636 ÷ 50 × 100 = 82.73, i.e. 83 marks out of 100. The leverage is stark: one test mark is worth 0.5% of aggregate, while one Intermediate mark (out of 1100) is worth about 0.036% and one Matric mark about 0.009%. One extra test mark moves you roughly as far as fourteen Intermediate marks. If you still have a test sitting ahead of you, that is where your merit is won or lost.",
+        ],
+      },
+      {
+        heading: "Result awaiting, A-Level and DAE: how PAS changes",
+        paragraphs: [
+          "The CUI notification covers every qualification route, and the PAS table is where students most often go wrong. If your HSSC Part-II result is awaited, COMSATS uses your HSSC Part-I percentage in place of the full Intermediate percentage: PAS = (Matric/O-Level percentage × 20) + (HSSC Part-I percentage × 80). A-Level students use O-Level and A-Level percentages the same way. DAE students use Matric/O-Level plus DAE; if the DAE result is awaited, a 60% projected DAE score is taken, and 80% of that projected score counts toward PAS — 48 out of 80, in the notification's own words.",
+          "A quick result-awaiting example: Matric 980/1100, Intermediate Part-I 470/550, test 65/100. Matric contributes (980 ÷ 1100 × 10) = 8.9091. Part-I contributes (470 ÷ 550 × 40) = 34.1818. The test contributes (65 ÷ 100 × 50) = 32.5000. Aggregate: 75.5909%. Two warnings. First, always divide by the total printed on your own mark sheet — boards differ, and using 1100 for a 550-mark Part-I (or the reverse) is the classic error. Second, A-Level students must work from their IBCC equivalence percentages, not from raw grades.",
+        ],
+      },
+      {
+        heading: "Which test counts: CUI-CBT or NTS NAT",
+        paragraphs: [
+          "COMSATS accepts two routes to the test half of your merit: its own Computer-Based Test (CUI-CBT), sat at CUI campuses on the dates shown in the admission portal, or a valid NTS score. The Lahore campus admissions page states it directly: entry test means the Computer-Based Test at CUI campuses on available dates, or valid NAT/HAT/GAT scores through NTS. The Islamabad campus page lists December CBT sittings for Spring 2027 (6, 20, 27, 29 and 30 December) and reminds applicants to check the official admissions portal for the latest test schedule before appearing — book your sitting in the portal and re-check it there, because sittings fill and schedules move.",
+          "One validity rule matters if you are reusing an old score: under the CUI notification, a NAT result stays valid for one year from the date of the test (GAT-General and GAT-Subject stay valid for two years). An expired NAT does not count, however good it was. And because the test is 50% of merit, treat the choice seriously: if your existing valid score is weak, a fresh CBT sitting before your campus deadline is usually worth far more than any improvement you could still make to board marks, which are already fixed.",
+        ],
+      },
+      {
+        heading: "Architecture and Design use a different formula",
+        paragraphs: [
+          "Do not use the 10/40/50 formula for the Faculty of Architecture and Design. For B. Architecture, B. Design and Fine Arts programmes, the CUI notification sets merit as: PAS 15% + Entry Test/NTS 15% + Creative Aptitude Test 70%, where the aptitude component itself is Drawing Test 25%, Write-up 10%, Interview 30% and Portfolio 5%. Your boards and test together are worth only 30% there; the departmental aptitude work decides the seat. If you are applying to both a regular BS programme and an Architecture/Design programme, you have two different merits — calculate each with its own formula.",
+        ],
+      },
+      {
+        heading: "Spring 2027 admissions: the verified dates",
+        paragraphs: [
+          "Spring 2027 admissions are open for BS, MS and PhD programmes, and the whole application is online at admissions.comsats.edu.pk — no paper form is needed, as both official campus pages state. Each of the seven campuses (Islamabad, Lahore, Abbottabad, Wah, Attock, Sahiwal and Vehari) runs its own deadline, so the date that matters is your campus's date. Here are the two schedules we verified directly on official campus pages on 2 December 2026. Islamabad campus: online applications opened 8 November 2026, the application deadline is Friday 18 December 2026, the 1st merit list is announced Friday 1 January 2027, orientation is 31 January 2027, and classes begin Monday 1 February 2027. Lahore campus: applications are open now, the last date to apply is Monday 4 January 2027, the undergraduate merit list is displayed Friday 15 January 2027, and classes begin Monday 1 February 2027.",
+          "For the other five campuses we are deliberately not printing exact last dates on this page: secondary reports disagree with each other on some of them, and a wrong deadline is worse than no deadline. What is certain is that every campus has its own date in the same December–January window and that Islamabad, closing 18 December, is the earliest. Open your campus page and the admission portal, note your campus's last date, and apply well before it. The portal flow itself is straightforward: sign up and log in, read the instructions and eligibility criteria, enter personal details exactly as on your Matric/O-Level certificate, upload your photo, enter education details from Matric onward, enter your NTS details if you have a valid result, select your programme choices, upload documents, confirm the fee, and submit. Then track your merit position from the portal.",
+        ],
+        list: [
+          "Islamabad: apply by Friday 18 December 2026; 1st merit list Friday 1 January 2027; classes Monday 1 February 2027.",
+          "Lahore: apply by Monday 4 January 2027; merit list Friday 15 January 2027; classes Monday 1 February 2027.",
+          "Abbottabad, Wah, Attock, Sahiwal, Vehari: each campus has its own deadline — confirm yours on the official campus page and admissions.comsats.edu.pk before you rely on any date.",
+          "Apply online only. No physical form submission is required.",
+          "Check the portal for current CBT sittings and eligibility before you book a test.",
+        ],
+      },
+      {
+        heading: "What aggregate is safe? An honest answer on closing merit",
+        paragraphs: [
+          "Students ask for a single COMSATS closing merit, and the honest answer is that no such single number exists. COMSATS publishes merit lists campus by campus and programme by programme, so the same aggregate can win a seat at one campus and fall short at another, and Computer Science at a large campus closes far above a less demanded programme at a smaller one. Any website quoting one universal COMSATS closing figure is averaging away the only detail that matters. This page therefore publishes no closing number: compare your aggregate against the last official merit list for your exact campus and programme on the admission portal, and apply to a spread of programmes above and below that line.",
+          "What you can control today is arithmetic and timing. Calculate your aggregate to full precision with the formula above, set your test target by running the formula backwards, and meet your campus deadline with a valid test score in hand. Our free COMSATS merit calculator on this site uses the same verified 10/40/50 weights — run your own marks through it, then read our NUST aggregate guide and FAST aggregate guide to see how differently the same student scores under each university's formula before you finalise your preferences.",
+        ],
+      },
+      {
+        heading: "Page notes: sources and what we did not publish",
+        paragraphs: [
+          "Known and verified: the merit formula and PAS table from the CUI Admission Merit Calculation Formula notification published on comsats.edu.pk (effective Spring 2021); the Islamabad Spring 2027 timeline from the official Islamabad campus admissions page; the Lahore Spring 2027 schedule from the official Lahore campus admissions page; and the online application steps from the official admission portal. All checked on 2 December 2026. Deliberately unpublished here: the exact last dates and merit-list dates for Abbottabad, Wah, Attock, Sahiwal and Vehari (secondary reports conflict, so confirm on your campus page), all fee figures, programme-wise eligibility minima, and every closing merit. Admission formulas and dates can change between cycles — verify against the official COMSATS portal before applying.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the COMSATS aggregate formula?",
+        answer: "Aggregate = (Matric ÷ total × 10) + (Intermediate ÷ total × 40) + (Entry test ÷ 100 × 50). Officially, CUI first computes PAS = (Matric/O-Level % × 20) + (HSSC % × 80), then Merit = (PAS % × 50) + (Test % × 50) — the same 10/40/50 result.",
+      },
+      {
+        question: "Can I apply to COMSATS with Intermediate Part-I only?",
+        answer: "Yes. If your HSSC Part-II result is awaited, COMSATS uses your Part-I percentage in the PAS calculation: PAS = (Matric/O-Level % × 20) + (HSSC Part-I % × 80). Example: 980/1100, 470/550 and 65/100 give 75.5909%.",
+      },
+      {
+        question: "Does COMSATS accept NTS NAT, or only its own test?",
+        answer: "Both. You can sit the CUI Computer-Based Test at a CUI campus on a portal date, or use a valid NTS NAT score. A NAT result stays valid for one year from the test date under the CUI notification; an expired score does not count.",
+      },
+      {
+        question: "What is the last date to apply for COMSATS Spring 2027?",
+        answer: "It depends on the campus. Verified on official campus pages: Islamabad closes Friday 18 December 2026 (1st merit list 1 January 2027) and Lahore closes Monday 4 January 2027 (merit list 15 January 2027); classes begin 1 February 2027. The other five campuses have their own deadlines — confirm yours on the official campus page and admissions.comsats.edu.pk.",
+      },
+      {
+        question: "Is the COMSATS formula the same for Architecture and Design?",
+        answer: "No. For B. Architecture, B. Design and Fine Arts, merit = PAS 15% + Entry Test/NTS 15% + Creative Aptitude Test 70% (Drawing 25%, Write-up 10%, Interview 30%, Portfolio 5%). The standard 10/40/50 formula does not apply there.",
+      },
+      {
+        question: "What is the COMSATS closing merit for Computer Science?",
+        answer: "There is no single figure: COMSATS merit lists are campus- and programme-wise, so CS closes at different aggregates at different campuses. Check the last official merit list for your campus and programme on the admission portal, and compare your calculated aggregate against that list only.",
+      },
+    ],
+    relatedCalculators: ["comsats", "nust", "fast"],
+  },
 ];
