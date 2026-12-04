@@ -140,4 +140,142 @@ export const BLOG_POSTS_PART12: BlogPost[] = [
     ],
     relatedCalculators: ["nums", "kemu", "duhs"],
   },
+  {
+    slug: "uhs-third-selection-list-2026-results",
+    image: "/blog/uhs-third-selection-list-2026-results.svg",
+    imageAlt: "UHS 3rd selection list 2026 results illustration — public and private lists displayed 3 December, fee deadline 8 December 5 PM",
+    title: "UHS 3rd Selection List 2026 Results (3 December): Public & Private Lists Out, Fee Deadline 8 December",
+    description:
+      "UHS displayed the 3rd college-wise MBBS selection lists for 2026-27 on Thursday 3 December 2026 — public list 3,946 candidates, private list 4,309 candidates. How to check your name, what the totals mean, and the fee and joining steps to finish by 5:00 PM Tuesday 8 December 2026.",
+    category: "Guides",
+    date: "December 2026",
+    readTime: "8 min read",
+    intro:
+      "The UHS 3rd selection lists for MBBS session 2026-27 are out. The University of Health Sciences Lahore displayed the third college-wise lists for Punjab public and private medical colleges on Thursday 3 December 2026, on the same portals where you applied. If you applied for MBBS this session, check the new list even if you were already selected: the third list fills seats vacated after the second list and upgrades already-selected candidates to colleges higher on their own preference order, so your college may have changed. Candidates selected from the waiting list face a hard deadline — fee and joining formalities must be completed on or before 5:00 PM on Tuesday 8 December 2026. This guide explains where the lists are, how to read your row correctly, what the headline totals do and do not mean, the exact public and private fee steps from the official notices, and how to verify your aggregate against the earlier lists. College-wise closing aggregates for the third list are deliberately not printed here, because they were not read from the list tables for this guide — your own row on the official portal is the record.",
+    sections: [
+      {
+        heading: "What UHS displayed on 3 December — and the date slip",
+        paragraphs: [
+          "Both third lists carry the date 03-Dec-2026 on the official portals. The public list, titled 3rd Selection List of Public MBBS for session 2026-27, shows 3,946 candidates across open merit and the reserved categories carried in the public process. The private list, titled 3rd Selection List of Private MBBS for session 2026-27, shows 4,309 candidates across open merit and overseas seats. Each list is attached to an official notice dated December 03, 2026 — the public notice is the Third College-Wise Selection List for Admission in Public Sector Medical Colleges of Punjab, and the private notice covers private sector colleges against open merit and overseas quota. The private notice states plainly that the list was prepared against seats vacated after the Second Selection List displayed on November 24, 2026.",
+          "The display date slipped from the published schedule, and students who planned around the schedule should note it. The UHS schedule printed the private third list for Friday 27 November 2026 and the public third list for Tuesday 1 December 2026. In the event, both lists were displayed together on Thursday 3 December 2026. The second lists had also landed a day late, on Tuesday 24 November 2026, with 3,946 candidates on the public list and 4,500 on the private list. Treat every earlier date still circulating in forwarded messages as superseded: the portal date and the notice attached to your list govern. One separate track did not move with these lists — the reserved-quota second selection list was not visible on uhs.edu.pk or the quota portal when checked on Friday 4 December 2026, so quota candidates must keep watching their own portal rather than assuming the 3 December lists cover them.",
+        ],
+        list: [
+          "Public 3rd list: displayed Thursday 3 December 2026, 3,946 candidates, on publicmbbs.uhs.edu.pk.",
+          "Private 3rd list: displayed Thursday 3 December 2026, 4,309 candidates, on privatembbs.uhs.edu.pk.",
+          "Scheduled dates were 27 November (private) and 1 December (public) — both lists arrived on 3 December.",
+          "Fee and joining deadline for waiting-list selectees: Tuesday 8 December 2026, 5:00 PM, both tracks.",
+          "Quota 2nd list: not visible on official sites when checked Friday 4 December 2026 — separate track.",
+        ],
+      },
+      {
+        heading: "How to check your name on the 3rd list",
+        paragraphs: [
+          "Check only on the portal where you applied. Public candidates open the merit-lists page on publicmbbs.uhs.edu.pk and open the 3rd Selection List of Public MBBS. Private candidates open the merit-lists page on privatembbs.uhs.edu.pk and open the 3rd Selection List of Private MBBS. You do not need to log in to view the lists: search by your name, tracking ID or CNIC, or filter by college, then read your full row — name, category, aggregate, and the upgraded-from and upgraded-to colleges. The main UHS website links to both portals from its public notices, so if a forwarded link looks unfamiliar, start from uhs.edu.pk and follow the selection-list buttons instead.",
+          "Read the row, not just the name. A candidate selected in an earlier list can appear again with a different college in the upgraded-to column, and a waiting-list candidate can appear for the first time. If your name is missing, check three things before concluding anything: that you are searching the correct track (public and private are separate lists with separate portals), that you are searching with the same tracking ID and CNIC spelling as your application, and that the college you expected was actually on your preference order — a college left off your list cannot select you, and preferences cannot be changed at this stage. UHS does not send call letters for these lists; checking the portal is your own responsibility, and screenshots forwarded on social media are not a substitute for your official row.",
+        ],
+      },
+      {
+        heading: "What the totals mean: 3,946 and 4,309 are list sizes, not new seats",
+        paragraphs: [
+          "The headline totals count every candidate placed on the list, not the number of new selections. The public third list shows 3,946 candidates — exactly the same total as the public second list of 24 November. That does not mean nothing changed: the third list re-issues the full college-wise placement after vacancies and upgrades, so most rows are candidates who already held seats, some upgraded to a higher-preference college, and a smaller number are waiting-list candidates selected for the first time. Only your row tells you which group you are in. The private total moved from 4,500 on the second list to 4,309 on the third; again, the figure is the size of the placed list, not a count of fresh offers, and this guide does not split it further because the official notices do not publish that split.",
+          "This distinction matters for your next step. Candidates selected from the waiting list for the first time in the third list must complete fee and joining by 8 December, as the next two sections explain. Candidates who were already selected and have simply been upgraded, or who stay in the same college, follow the instructions in the notice attached to their list and their college directions — do not assume the waiting-list steps are the only steps that apply to you, and do not assume they do not apply. Open the notice PDF linked from your list page and read the point that describes your situation before you pay anything.",
+        ],
+      },
+      {
+        heading: "Public list: fee and joining by Tuesday 8 December, 5:00 PM",
+        paragraphs: [
+          "For public colleges, the official third-list notice gives waiting-list selectees three working days: deposit the prescribed college fee and other applicable dues at the nearest branch of the Bank of Punjab on or before 5:00 PM on Tuesday 8 December 2026, as mentioned on the fee challan, and visit the allotted college in person on or before the same deadline with the paid fee challan and all original academic documents. Download the challan by logging in on the public portal — the amount is the prescribed amount on your challan, and this guide prints no single public fee figure because the notice ties the amount to the challan rather than to one headline number. Keep the paid challan and every receipt until your admission is finalized at the college.",
+          "Missing the deadline costs the seat. Across this admission cycle, UHS has consistently treated unpaid or unjoined selections as vacated for the next candidate, which is exactly how third-list seats arose from second-list vacancies. If you were upgraded to a different public college, report as the notice and the new college direct, with your originals and payment proof; do not continue reporting to the old college on an assumption. If anything in your row looks wrong — marks, category, or college — use the correction channel stated on the portal and in the notice immediately, while the 8 December window is still open, rather than waiting for the deadline day.",
+        ],
+        list: [
+          "Log in on publicmbbs.uhs.edu.pk and download your fee challan.",
+          "Deposit the prescribed fee at Bank of Punjab on or before Tuesday 8 December 2026, 5:00 PM.",
+          "Visit the allotted college in person by the same deadline with paid challan and original documents.",
+          "Upgraded? Follow the notice and the new college instructions — do not assume the old college still holds you.",
+        ],
+      },
+      {
+        heading: "Private list: Rs 600,000 challan by Tuesday 8 December, 5:00 PM",
+        paragraphs: [
+          "For private colleges, the official third-list notice sets the same clock for candidates from the waiting list selected for the first time in the third list: complete the mandatory steps by 5:00 PM on Tuesday 8 December 2026. Log in on privatembbs.uhs.edu.pk, generate the prescribed admission fee challan of PKR 600,000, deposit it at any Bank of Punjab branch or through a 1Bill invoice, and upload the paid challan or slip within the deadline. Note the payment wording carefully: the private process uses a 1Bill invoice generated from your account — a generic 1Bill top-up is not the same thing, a distinction UHS instructions have stressed throughout this cycle. Pay only through the challan the portal generates for you, never through an agent.",
+          "The Rs 600,000 is the UHS admission deposit for the private track; it is not a statement of any one college total tuition, which differs by college and is handled under the college and UHS rules after selection. This guide prints no single private tuition figure because no single figure exists. If you were already selected in an earlier private list and your row shows an upgrade, read the full notice on the private portal for the steps that apply to upgraded candidates before paying again or assuming nothing is due — the waiting-list paragraph quoted above is written for first-time selectees, and your category may carry different instructions in the same notice.",
+        ],
+        list: [
+          "Log in on privatembbs.uhs.edu.pk and generate the Rs 600,000 admission fee challan.",
+          "Deposit at Bank of Punjab or through the 1Bill invoice by Tuesday 8 December 2026, 5:00 PM.",
+          "Upload the paid challan or slip on the portal within the same deadline.",
+          "Already selected earlier and upgraded? Read the full notice for your category before paying.",
+        ],
+      },
+      {
+        heading: "Worked example: verify your aggregate against the earlier lists",
+        paragraphs: [
+          "UHS merit for session 2026-27 uses the Punjab admission policy formula: Aggregate = (Matric obtained divided by Matric total times 10) + (FSc obtained divided by FSc total times 40) + (MDCAT obtained divided by 180 times 50). The provincial MDCAT is scored out of 180 — never divide it by 200, which is the separate NUMS test total. Eligibility behind the lists requires at least 60% in FSc Pre-Medical and at least 55% in MDCAT for MBBS (50% for BDS), with MDCAT sessions 2024, 2025 and 2026 accepted under the policy. Passing the floor only makes you eligible; placement is decided by the full aggregate against other candidates in your category and preference order.",
+          "Take a student with 1050 out of 1100 in Matric, 1000 out of 1100 in FSc, and 150 out of 180 in MDCAT. Matric contributes (1050 divided by 1100 times 10) = 9.5455. FSc contributes (1000 divided by 1100 times 40) = 36.3636. MDCAT contributes (150 divided by 180 times 50) = 41.6667. Final aggregate: 87.5758%. Now take 1050 out of 1100 in Matric (9.5455), 1040 out of 1100 in FSc (37.8182), and 165 out of 180 in MDCAT (45.8333): the aggregate is 93.1970%. For scale, the first public list was reported to close at 93.297% overall open merit, with King Edward Medical University highest at 95.3697% — so the second example sits just below the first-list floor, exactly the profile that later lists are built for, while the first example sits well below the public open-merit band. Run your own marks through the KEMU merit calculator on this site, which uses the same 10/40/50 formula, and compare your figure with your official row before deciding anything.",
+          "The formula also works backwards. Suppose your boards give you 1050 out of 1100 in Matric (9.5455) and 1000 out of 1100 in FSc (36.3636) — 45.9091 combined. To reach 93.297%, the MDCAT must supply 47.3879 points, which means 47.3879 divided by 50 times 180 = about 171 out of 180. To reach the King Edward first-list figure of 95.3697%, you would need about 179 out of 180. The per-mark arithmetic explains the crowded merit band: one MDCAT mark equals 0.2778 aggregate points, roughly 7.6 FSc marks, so a few test marks separate hundreds of candidates.",
+        ],
+        list: [
+          "Formula: Matric 10% + FSc 40% + MDCAT 50% (MDCAT out of 180).",
+          "Example: 1050/1100 + 1000/1100 + 150/180 = 87.5758%.",
+          "Example near the line: 1050/1100 + 1040/1100 + 165/180 = 93.1970%.",
+          "One MDCAT mark = 0.2778 points; never divide a provincial MDCAT score by 200.",
+        ],
+      },
+      {
+        heading: "Closing merits: what is known, and what this guide does not print",
+        paragraphs: [
+          "Read closing figures with their labels attached. The first public list of 17 November 2026 was reported across news coverage to close at 93.297% for open merit, with King Edward Medical University at 95.3697%, Allama Iqbal Medical College at 94.875%, and Services Institute of Medical Sciences at 94.3917%. Calculations from the official second-list tables put the public second-list floor near 93.2167% and King Edward near 95.3694% — a small downward move, as expected when vacated seats are refilled. On the private side, the first list was reported with Al-Aleem Medical College highest near 91.6051% and Sahara Medical College lowest near 75.1354%, and second-list coverage reported a private floor near 67.4167%. These are reported and calculated figures from earlier lists, useful for judging where you stand, not official UHS closing tables — UHS publishes candidate lists, not a separate closing-merit table.",
+          "No third-list closing aggregate is printed in this guide. The college-wise minima for the 3 December lists were not read from the list tables for this guide, and inventing them from the totals would mislead students at the exact moment they must decide whether to pay. If you need the closing figure for a specific college, open that college rows on the official list and read the lowest aggregate placed there in your category — that row is the record. Expect third-list closings to sit at or slightly below second-list levels in most colleges, because each round fills seats freed by non-joiners, but treat that as direction, not as a number you can plan fees around.",
+        ],
+      },
+      {
+        heading: "Still waiting, upgraded, or quota? What happens next",
+        paragraphs: [
+          "The third list is the last round printed in the published UHS MBBS schedule for 2026-27. Any further list would require a fresh UHS notice against seats that free up after the 8 December deadline, and no such notice had been announced in the portals checked for this guide — do not plan around a promised fourth list. MBBS classes are scheduled to begin on Monday 1 February 2027. If your name is still missing, keep your documents and fee funds ready in case a further notice appears, watch only the official portals, and keep parallel options alive: BDS runs on a separate timetable, with public BDS applications scheduled for 15 to 30 December 2026 and the first public BDS selection list in January 2027, covered in the BDS application guide on this site.",
+          "Quota candidates follow a different clock. The quota first selection list (27 November 2026, 214 candidates) carried a fee and joining deadline of Thursday 3 December 2026 at 5:00 PM, which has now passed. The quota second list was expected in the schedule for Friday 4 December 2026, but it was not visible on uhs.edu.pk or the quota merit-lists page when checked on 4 December — the quota portal showed no published lists at that check. If you are a quota candidate, recheck the quota portal and uhs.edu.pk directly rather than relying on the public 3 December list, and when the second quota list appears, complete its challan, Bank of Punjab payment, and college reporting exactly as its notice directs, including any joined-status step. NUMS is a completely separate system again: its first-list fee deadline fell on Friday 4 December 2026 before 9:00 AM, covered in the NUMS results guide on this site.",
+        ],
+      },
+      {
+        heading: "Page notes: sources and what this guide does not claim",
+        paragraphs: [
+          "Verified on the official UHS portals checked Friday 4 December 2026: the public and private 3rd Selection Lists for session 2026-27 dated 03-Dec-2026 (public 3,946 candidates; private 4,309 candidates), the second lists dated 24-Nov-2026 (public 3,946; private 4,500), the attached official notices dated December 03, 2026, the public waiting-list deadline (Bank of Punjab deposit and college reporting on or before 5:00 PM Tuesday 8 December 2026), and the private waiting-list steps (Rs 600,000 challan via Bank of Punjab or 1Bill invoice with upload by 5:00 PM Tuesday 8 December 2026). The absence of a quota second list is stated only as checked on 4 December 2026 on uhs.edu.pk and the quota portal; lists can be displayed later, so quota readers must recheck. The 10/40/50 formula, eligibility floors, and scheduled dates (private third list 27 November, public third list 1 December, classes 1 February 2027, BDS December to January schedule) come from the Punjab admission policy and UHS schedule as verified in earlier guides on this site. First- and second-list closing figures are labelled reported or calculated from list tables in independent coverage; they are benchmarks, not official closing tables. Deliberately unpublished here: any third-list college-wise closing aggregate (not read from the tables), any count of newly selected candidates within the totals (not published in the notices), any single public fee amount (the challan governs), any quota second-list date beyond the schedule expectation, and any fourth-list promise (none announced).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "When was the UHS 3rd selection list 2026 displayed?",
+        answer: "Thursday 3 December 2026, for both public and private MBBS colleges in Punjab, session 2026-27. The schedule had printed 27 November for private and 1 December for public; both lists were displayed together on 3 December on the official portals.",
+      },
+      {
+        question: "How do I check the UHS 3rd selection list?",
+        answer: "Public candidates use publicmbbs.uhs.edu.pk merit-lists; private candidates use privatembbs.uhs.edu.pk merit-lists. Open the 3rd Selection List and search by name, tracking ID or CNIC, or filter by college. No login is needed to view; login is needed to download or generate your fee challan.",
+      },
+      {
+        question: "How many candidates are on the UHS 3rd lists?",
+        answer: "Public list: 3,946 candidates. Private list: 4,309 candidates. These are total placed candidates on each list, including already-selected and upgraded candidates — not counts of new selections. Your row shows whether you are newly selected, upgraded, or unchanged.",
+      },
+      {
+        question: "What is the public 3rd list fee deadline?",
+        answer: "Tuesday 8 December 2026 at 5:00 PM for candidates selected from the waiting list: deposit the prescribed college fee at Bank of Punjab within three working days as shown on your challan, and visit the allotted college in person by the same deadline with the paid challan and original documents.",
+      },
+      {
+        question: "What is the private 3rd list fee deadline and amount?",
+        answer: "Tuesday 8 December 2026 at 5:00 PM for waiting-list candidates selected for the first time in the third list: log in, generate the Rs 600,000 admission fee challan, deposit at Bank of Punjab or through the 1Bill invoice, and upload the paid challan within the deadline.",
+      },
+      {
+        question: "What is the UHS 3rd list closing merit?",
+        answer: "No official closing table is published, and this guide does not print third-list closings because they were not read from the list tables. For scale, the first public list was reported to close at 93.297% open merit (King Edward 95.3697%). Read the lowest aggregate in your college and category on the official list for the third-list figure.",
+      },
+      {
+        question: "Is the UHS quota 2nd selection list out?",
+        answer: "It was not visible on uhs.edu.pk or the quota merit-lists page when checked on Friday 4 December 2026. The quota first list (27 November) had a joining deadline of 3 December 5:00 PM. Quota candidates should recheck the quota portal directly; the public 3 December list is a separate track.",
+      },
+      {
+        question: "How is the UHS aggregate calculated?",
+        answer: "Aggregate = (Matric divided by total times 10) + (FSc divided by total times 40) + (MDCAT divided by 180 times 50). Example: 1050/1100, 1040/1100 and 165/180 give 93.1970%. Eligibility needs 60% in FSc and 55% in MDCAT for MBBS.",
+      },
+    ],
+    relatedCalculators: ["kemu", "duhs", "nums"],
+  },
 ];

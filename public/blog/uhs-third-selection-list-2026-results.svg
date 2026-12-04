@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#0e5e6b"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="90" r="180" fill="#f59e0b" opacity="0.14"/>
+  <circle cx="90" cy="560" r="200" fill="#38bdf8" opacity="0.10"/>
+  <text x="70" y="100" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#fbbf24" letter-spacing="3">UHS PUNJAB · MBBS SESSION 2026-27</text>
+  <text x="70" y="178" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">3rd Selection List</text>
+  <text x="70" y="248" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">2026 Results</text>
+  <text x="70" y="308" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#e0e7ff">Public and private lists are out —</text>
+  <text x="70" y="348" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#e0e7ff">check your college and finish fee steps</text>
+  <rect x="70" y="390" width="300" height="62" rx="31" fill="#f59e0b"/>
+  <text x="220" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1f2937">3 DEC OUT</text>
+  <rect x="390" y="390" width="400" height="62" rx="31" fill="#ffffff" opacity="0.15"/>
+  <text x="590" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">FEE BY 8 DEC 5 PM</text>
+  <rect x="810" y="390" width="320" height="62" rx="31" fill="#ffffff" opacity="0.15"/>
+  <text x="970" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">PUBLIC + PRIVATE</text>
+  <rect x="70" y="490" width="1060" height="72" rx="16" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.25"/>
+  <text x="600" y="522" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#e0f2fe">Public 3,946 names · Private 4,309 names — check only on UHS portals</text>
+  <text x="600" y="550" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#fde68a">Quota 2nd list not yet displayed — classes begin 1 February 2027</text>
+</svg>
