@@ -278,4 +278,142 @@ export const BLOG_POSTS_PART12: BlogPost[] = [
     ],
     relatedCalculators: ["kemu", "duhs", "nums"],
   },
+  {
+    slug: "nums-second-selection-list-2026-results",
+    image: "/blog/nums-second-selection-list-2026-results.svg",
+    imageAlt: "NUMS MBBS second selection list 2026 results illustration — 4 December list, lowest aggregates 88.36 to 89.49, fee deadline 8 December 9 AM",
+    title: "NUMS MBBS Second Selection List 2026 Results (4 December): Closing Merits by College & Fee Deadline 8 December",
+    description:
+      "The NUMS MBBS second selection list for session 2026-27 was displayed Friday 4 December 2026 — 500 new entries and 99 upgrades across 8 colleges, lowest aggregates from 88.3585 (KIMS Karachi) to 89.4862 (CMH Multan). How to check your result, read New Entry versus Upgraded From, pay the Rs 250,000 NUMS confirmation fee plus college fee before 9:00 AM Tuesday 8 December, and what happens if your name is still missing.",
+    category: "Guides",
+    date: "December 2026",
+    readTime: "8 min read",
+    intro:
+      "The NUMS MBBS second selection list for session 2026-27 is out. NUMS displayed the college-wise Second Selection List for Open Merit Seats dated Friday 4 December 2026 under its notice Merit Lists of Candidates for Admission in MBBS Session 2026-27, three days after the first lists and on the same day the first-list fee window closed. Counting the rows in the official PDF gives 500 candidates marked New Entry and 99 upgrade rows across the eight private sector affiliated medical colleges. If your name appears for the first time on this list, or you have been upgraded to a college higher on your preference order, the clock is already running: NUMS requires the Rs 250,000 admission confirmation fee and your college fee to be paid latest by Tuesday 8 December 2026 before 9:00 AM, or your selection is cancelled. This guide explains the lowest aggregate at every college on the second list, how far merit moved from the first list, how to read your row, exactly what to pay and in what order, and what the coming rounds mean if your name is still missing. Lowest-aggregate figures below were verified in the official NUMS PDF; NUMS has not published a separate closing-merit table, so the PDF remains the record if any figure differs from your own reading.",
+    sections: [
+      {
+        heading: "What NUMS displayed on 4 December",
+        paragraphs: [
+          "The second list follows the first-list fee deadline exactly as the upgradation cycle intends. NUMS displayed the provisional merit list on Sunday 29 November 2026, the first MBBS selection lists on Tuesday 1 December 2026, and required first-list candidates to pay both fees before 9:00 AM on Friday 4 December 2026. The second college-wise list, titled Second Selection List - Open Merit Seats (MBBS) Session 2026-27 and dated Friday 4 December 2026, was then displayed under the same NUMS notice. Every seat freed by a first-list candidate who did not pay, and every seat freed when a paid candidate moves up to a preferred college, is refilled in this round on merit-cum-preference.",
+          "The Open Merit PDF covers the eight private sector affiliated medical colleges in the NUMS centralized process. Two boundaries matter. First, the official notice also lists a Second Selection List for Baluchistan Open Merit for QIMS Quetta Balochistan domicile seats — that is a separate list with its own rows, and this guide does not print its closing figures because that PDF was not read for this post; Balochistan domicile candidates must check that list and the portal directly. Second, overseas Pakistani and dual national seats are ranked separately, so none of the open-merit figures below apply to that category. The Armed Forces-administered attached colleges publish their own lists on their own college websites, as with the first list.",
+        ],
+        list: [
+          "Provisional merit list: displayed Sunday 29 November 2026.",
+          "First MBBS selection lists: displayed Tuesday 1 December 2026; fees due before 9:00 AM Friday 4 December 2026.",
+          "Second MBBS selection list (Open Merit): dated Friday 4 December 2026 — 500 new entries, 99 upgrades.",
+          "Fee deadline for second-list candidates: Tuesday 8 December 2026, before 9:00 AM — both fees.",
+          "First BDS selection list: Thursday 7 January 2027 (NUMS states the BDS process commences in the first week of January 2027).",
+          "Classes begin (tentative): Monday 15 February 2027 for MBBS, Monday 15 March 2027 for BDS.",
+        ],
+      },
+      {
+        heading: "Second-list lowest aggregates by college (4 December 2026)",
+        paragraphs: [
+          "NUMS publishes college-wise selection lists, not a single closing-merit table. The figures below are the lowest aggregate shown for each college on the second list, verified in the official PDF. At every college the lowest figure belongs to a New Entry row, so it is also the lowest aggregate among newly selected candidates in this round. Read them as second-list numbers only: they are not final closing merits, because later upgradation rounds fill further freed seats and usually reach lower aggregates before NUMS declares a list final.",
+          "CMH Multan Institute of Medical Sciences shows the highest second-list low at 89.4862, followed closely by CMH Lahore Medical College at 89.4062 and QIMS Quetta on its rest-of-country seats at 89.2667. CMH Institute of Medical Sciences Bahawalpur shows 88.8911, CMH Kharian Medical College 88.8083, HITEC Institute of Medical Sciences Taxila 88.5083, Wah Medical College 88.4832, and Karachi Institute of Medical Sciences the lowest open-merit figure at 88.3585. The full spread from highest to lowest college low is only about 1.13 points, so college choice on the second list turns on preference order and seat availability more than on a wide merit gap.",
+        ],
+        list: [
+          "CMH Multan (CIMS): 36 new entries, 45 upgrades, lowest aggregate 89.4862 (first list 90.8332).",
+          "CMH Lahore: 57 new entries, 29 upgrades, lowest aggregate 89.4062 (first list 91.9710).",
+          "QIMS Quetta (rest of country): 11 new entries, 4 upgrades, lowest aggregate 89.2667 (first list 90.4729).",
+          "CMH Bahawalpur: 53 new entries, 3 upgrades, lowest aggregate 88.8911 (first list 90.3500).",
+          "CMH Kharian: 78 new entries, 8 upgrades, lowest aggregate 88.8083 (first list 90.6165).",
+          "HITEC-IMS Taxila: 92 new entries, 2 upgrades, lowest aggregate 88.5083 (first list 90.2801).",
+          "Wah Medical College: 119 new entries, 8 upgrades, lowest aggregate 88.4832 (first list 90.1380).",
+          "KIMS Karachi: 54 new entries, 0 upgrades, lowest aggregate 88.3585 (first list 89.9880).",
+        ],
+      },
+      {
+        heading: "How far merit moved from the first list",
+        paragraphs: [
+          "Comparing each college second-list low with its first-list closing shows how much room the first round of non-payments and upgrades created. CMH Lahore moved the most, from 91.9710 on 1 December to 89.4062 on 4 December, a drop of about 2.56 points. CMH Kharian dropped about 1.81 points, HITEC-IMS about 1.77, Wah Medical College about 1.65, KIMS Karachi about 1.63, CMH Bahawalpur about 1.46, CMH Multan about 1.35, and QIMS Quetta rest-of-country about 1.21 points. In plain terms, candidates roughly one to two and a half aggregate points below each first-list closing were reached in this round.",
+          "Do not turn that movement into a forecast. How far the next list reaches depends on how many second-list candidates pay by 8 December, how many paid candidates are upgraded, and how many seats each college still holds — none of which is knowable today. Last session, the final MBBS open-merit lists at these colleges ended between 83.8453 and 86.7318 after six rounds; that range shows how far NUMS lists have moved before, not where this session will end. NUMS guidelines state that 8 to 10 selection and upgradation lists are tentatively expected this session, after which remaining vacant seats are filled under the vacant seat policy. No date for a third list has been announced, and this guide prints none.",
+        ],
+      },
+      {
+        heading: "New Entry versus Upgraded From: how to read your row",
+        paragraphs: [
+          "Every row in the second-list PDF ends in one of two ways, and the difference decides what you must do next. A row marked New Entry means you are offered a seat at that college for the first time this session — you held no NUMS seat before this list. A row that names a college under Upgraded From means you already held a seat at the named college and are now listed at the college whose section you appear in instead. Wah Medical College brought in the largest number of new entrants in this round with 119, while CMH Multan recorded the most upgrades with 45. KIMS Karachi has no upgrade rows on this list: all 54 of its rows are new entries.",
+          "One pattern needs care. In a number of upgrade rows the college named under Upgraded From is the same college the candidate is listed under. The PDF does not explain those rows, so if your row looks like that, do not guess — confirm your current college, fee status, and next step on the official merit portal and your Admission Offer Letter. The lists carry the standard note that errors and omissions are accepted and may be corrected by the university at any stage. If your aggregate sits above a college second-list low but your name is missing from that college section, check the portal result first, then verify three things: that you are searching the correct seat category, that you listed that college in your preferences, and that your provisional-list row carried the correct marks. Preferences cannot be changed at this stage.",
+        ],
+      },
+      {
+        heading: "How to check whether you were selected or upgraded",
+        paragraphs: [
+          "Check on the official NUMS merit portal, not on a forwarded PDF. Open the link titled To check Final Merit Position and Aggregate from the NUMS notice Merit Lists of Candidates for Admission in MBBS Session 2026-27 on numspak.edu.pk — the portal is at mbbsmerit.numspak.edu.pk. Search with the identity you registered with: your KuickPay ID, CNIC, NICOP or passport number, or email address, exactly as you did for the provisional and first lists. NUMS states that only selected candidates can open the Pay Fee and Admission Offer Letter options through that link, so the presence of those two options on your result is itself the confirmation that you hold a seat. Download and read the Admission Offer Letter in full — it carries your college, your amounts, and your dates, and it governs over any guide including this one.",
+          "You can cross-check against the college-wise PDF linked from the same NUMS notice by searching it for your candidate ID. Balochistan domicile candidates should check the separate QIMS Baluchistan Open Merit second list rather than the rest-of-country section, and overseas candidates should use the Foreign Seat route on the portal. Treat any list reached from a social-media forward as unofficial until you have matched it on numspak.edu.pk. If you paid both fees for a first-list seat and your name does not appear on the second list, that alone does not cancel your seat — check the portal to confirm your allotted college still shows, and keep your payment receipts until admission is finalized.",
+        ],
+      },
+      {
+        heading: "The fee deadline: Tuesday 8 December before 9:00 AM — both fees, NUMS first",
+        paragraphs: [
+          "This is the section that decides whether a selection becomes an admission. The official NUMS instructions give selected candidates a total of three days to complete all payments. For the second list, the NUMS admission confirmation fee of Rs 250,000 for open merit and your college fee must both be submitted latest by Tuesday 8 December 2026 before 9:00 AM. Pay NUMS first: after depositing the confirmation fee to NUMS, you submit the remaining dues in contact with your respective college for admission finalization. If you pay NUMS on the third day, you must pay the college on the same day — there is no extra day for the second payment. The second-list PDF itself carries no fee details, so follow the notice instructions, the portal, and your Admission Offer Letter for your exact amounts and method.",
+          "The consequence of missing either payment is stated plainly in the NUMS instructions: candidates who do not complete fee payment at both NUMS and the respective college — or who pay only one of the two — are considered ineligible for final selection and the further upgradation process, and failure to deposit the fee within the due date results in cancellation of the selection. Paying NUMS alone does not hold your seat, and paying the college alone does not either. Coverage of the NUMS guidelines reports the confirmation fee for overseas Pakistani and dual national seats as Rs 400,000; your own Admission Offer Letter governs your category amount. College fees differ by college and are settled with the college after the NUMS payment — this guide prints no single college-fee figure because no single figure exists. Keep every payment receipt and screenshot until your admission is finalized at the college.",
+        ],
+      },
+      {
+        heading: "If you were upgraded: mandatory shift and the stay-put option",
+        paragraphs: [
+          "Under the NUMS 2026-27 admission guidelines, upgradation is not a choice you make after the list appears. Candidates placed at their first preference are excluded from later rounds. Candidates at a second or lower preference who paid both NUMS and the college can be upgraded to a college higher on their own preference order if their merit reaches it — and once upgraded, the shift to the higher college is mandatory, with no exceptions. The fee you paid your first college transfers with you to the new college under the guidelines; confirm with both colleges whether anything further is due, and complete any balance within the deadline on your offer letter.",
+          "The only way to stay at your current college is to opt out in advance. The guidelines provide a No Further Upgradation undertaking: submit the signed form to your college before the next selection list is displayed and email a scanned copy to the NUMS admissions address given in the guidelines. Waiting to refuse an upgrade after it is offered does not work. Two related rules protect your seat: paying only one of the two fees makes you ineligible for upgradation, so both payments must be complete; and if you accepted a seat at another university, the PMDC rule quoted in the guidelines requires you to disclose it and cancel it in writing, or later admission offers become void. Confirm every step on the portal — guidelines summaries, including this one, never override your Admission Offer Letter.",
+        ],
+      },
+      {
+        heading: "Worked example: check your aggregate against the second list",
+        paragraphs: [
+          "NUMS merit uses the official formula Matric 10 percent plus FSc 40 percent plus NUMS Entry Test 50 percent, with the test scored out of 200 — never out of 180, and never your MDCAT score. Take a student with 1050 out of 1100 in Matric, 1000 out of 1100 in FSc, and 170 out of 200 in the NUMS test. Matric contributes 1050 divided by 1100 times 10, which is 9.5455. FSc contributes 1000 divided by 1100 times 40, which is 36.3636. The test contributes 170 divided by 200 times 50, which is 42.5000. The final aggregate is 88.4091 percent.",
+          "Read that against the second list: 88.4091 sits just above the KIMS Karachi low of 88.3585, but below Wah Medical College at 88.4832 and every other college low this round — so on second-list terms this student reaches only KIMS Karachi among the eight, and only if KIMS was on the preference order. Now run it backwards. The boards supply 45.9091 points. To reach the CMH Multan low of 89.4862, the test must supply 43.5771 points, which means 175 marks out of 200. To reach the KIMS low of 88.3585, the test must supply 42.4494 points, which means 170 marks. The leverage is exact: one NUMS test mark is worth 0.25 aggregate points, about seven FSc marks, which is why small test differences decide close NUMS contests. Run your own numbers through the NUMS merit calculator on this site before drawing any conclusion about your chances.",
+        ],
+      },
+      {
+        heading: "Not on the second list, BDS-only candidates, and what comes next",
+        paragraphs: [
+          "If your name is on neither the first nor the second list, a later list can still select you — but only if a seat opens at a college on your submitted preference order and your merit reaches it. Nobody can promise how far the next list will move. Judge your position honestly: use your provisional-list merit position as well as your aggregate, compare your aggregate with this session first and second list lows and with last session final range of 83.8453 to 86.7318 as a reference only, and count how many colleges you actually listed. If your aggregate sits several points below every reference figure, keep parallel options open now — BDS, other admission routes, or a stronger attempt next session — instead of waiting on upgrades alone. NUMS informs selected candidates through its website, email, and SMS, so watch your registered email including spam.",
+          "BDS-only candidates have a clear instruction in the official notice: if you were offered MBBS but intend to seek admission to BDS only, you are not required to deposit the MBBS fee — wait for the BDS offer and deposit for the BDS seat accordingly. Not paying cancels only the MBBS selection. The first BDS selection list remains scheduled for Thursday 7 January 2027, with the BDS admission process commencing in the first week of January 2027. For MBBS, NUMS expects 8 to 10 selection and upgradation lists in total this session; after the last one, candidates stay where they were last placed and remaining vacant seats are filled under the vacant seat policy. No third-list date has been announced as of this guide — check the NUMS notice page and portal rather than any predicted date.",
+        ],
+      },
+      {
+        heading: "Page notes: what we know, what we refuse to guess",
+        paragraphs: [
+          "Known and verified for this guide: the second Open Merit list dated Friday 4 December 2026 on the official NUMS notice, the eight college lowest aggregates verified in the official PDF, the first-list closings from the 1 December lists, the Rs 250,000 open-merit confirmation fee with the Tuesday 8 December 2026 before 9:00 AM deadline for both fees from the official instructions, the three-day payment rule, the BDS-only exception, and the Thursday 7 January 2027 BDS first-list schedule. Row counts of 500 new entries and 99 upgrades come from counting New Entry and Upgraded From rows in the official PDF, with section totals cross-checked against the list serial numbers.",
+          "Unknown and therefore unpublished here: every final closing merit for 2026-27, because upgradation rounds are still running; any third-list date, because NUMS has announced none; the QIMS Balochistan domicile second-list closings, because that separate PDF was not read for this post; any overseas-category figures; and any single college-fee amount, because college dues are settled college by college after the NUMS payment. The moment NUMS displays the next list, this guide will be followed by a new post with the real, verified numbers. A missing number on this page is honesty; a guessed number anywhere would be a disservice to every student reading it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is the NUMS second selection list 2026 out?",
+        answer: "Yes. NUMS displayed the second MBBS Open Merit selection list dated Friday 4 December 2026 for its private sector affiliated medical colleges: 500 new entries and 99 upgrades across 8 colleges. The official notice also lists a second list for QIMS Baluchistan Open Merit seats.",
+      },
+      {
+        question: "What is the lowest aggregate on the NUMS second list 2026?",
+        answer: "Verified in the official PDF: CMH Multan 89.4862, CMH Lahore 89.4062, QIMS Quetta rest of country 89.2667, CMH Bahawalpur 88.8911, CMH Kharian 88.8083, HITEC-IMS Taxila 88.5083, Wah Medical College 88.4832, and KIMS Karachi 88.3585. These are second-round figures, not final closing merits.",
+      },
+      {
+        question: "How do I check the NUMS second selection list?",
+        answer: "Open the To check Final Merit Position and Aggregate link from the NUMS merit-lists notice on numspak.edu.pk (portal mbbsmerit.numspak.edu.pk) and search with your KuickPay ID, CNIC, NICOP or passport number, or email. Only selected candidates can open Pay Fee and Admission Offer Letter. You can also search the official college-wise PDF for your candidate ID.",
+      },
+      {
+        question: "What is the NUMS second list fee deadline?",
+        answer: "Tuesday 8 December 2026 before 9:00 AM for both payments: the Rs 250,000 NUMS admission confirmation fee for open merit plus your college fee. NUMS gives three days in all; if you pay NUMS on the third day, you must pay the college the same day. Missing either payment cancels the selection and ends upgradation eligibility.",
+      },
+      {
+        question: "What is the difference between New Entry and Upgraded From?",
+        answer: "New Entry means you are offered a seat at that college for the first time this session. Upgraded From names the college where you already held a seat; you are now listed at the new college instead. Under NUMS guidelines the shift is mandatory and your paid college fee transfers; to stay put you must submit the No Further Upgradation undertaking before the next list.",
+      },
+      {
+        question: "I paid for a first-list seat but I am not on the second list. Do I lose my seat?",
+        answer: "No. Not appearing on the second list means this round did not upgrade you. If you paid both NUMS and your college by the first-list deadline, check the portal to confirm your allotted college still shows and keep your receipts. Paying only one of the two fees would have made you ineligible for upgradation.",
+      },
+      {
+        question: "My name is on neither NUMS list. Can I still get a seat?",
+        answer: "Possibly, with no guarantee. A later list can select you only if a seat opens at a college on your preference order and your merit reaches it. NUMS expects 8 to 10 lists this session but has announced no third-list date. Compare your aggregate with the second-list lows (88.3585 to 89.4862) and last session final range (83.8453 to 86.7318) as reference only, and keep parallel options open.",
+      },
+      {
+        question: "How is the NUMS aggregate calculated?",
+        answer: "Aggregate = (Matric divided by total times 10) + (FSc divided by total times 40) + (NUMS Entry Test divided by 200 times 50). The test is out of 200, never 180, and your MDCAT score does not count. Example: 1050/1100, 1000/1100 and 170/200 give 88.4091%. One test mark equals 0.25 aggregate points, about seven FSc marks.",
+      },
+    ],
+    relatedCalculators: ["nums", "kemu", "duhs"],
+  },
 ];
