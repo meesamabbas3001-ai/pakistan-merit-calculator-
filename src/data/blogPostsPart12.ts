@@ -416,4 +416,116 @@ export const BLOG_POSTS_PART12: BlogPost[] = [
     ],
     relatedCalculators: ["nums", "kemu", "duhs"],
   },
+  {
+    slug: "szabmu-seventh-merit-list-2026-results",
+    image: "/blog/szabmu-seventh-merit-list-2026-results.svg",
+    imageAlt: "SZABMU 7th merit lists 2026 results illustration — FMC, SKZMDC and School of Dentistry lists dated 3-4 December, fee deadlines 7 and 8 December 2 PM",
+    title: "SZABMU 7th Merit List 2026 Results (3-4 December): FMC, SKZMDC & SOD Fee Deadlines 7-8 December",
+    description:
+      "SZABMU displayed the 7th MBBS/BDS merit lists for session 2026-27 on 3-4 December 2026 — SKZMDC Lahore fee by Monday 7 December 2:00 PM, FMC and School of Dentistry fee by Tuesday 8 December 2:00 PM. How to check your name on szabmu.edu.pk, read your row, and what the private 1st selected list (due 7 December) and BDS extension to 15 December mean for you — no invented closings.",
+    category: "Guides",
+    date: "December 2026",
+    readTime: "8 min read",
+    intro:
+      "SZABMU's federal MBBS/BDS admissions for session 2026-27 have reached their seventh round of merit lists — and the fee clocks are short. The 7th MBBS list for Shaikh Khalifa Bin Zayed Al-Nahyan Medical and Dental College (SKZMDC), Lahore is dated Thursday 3 December 2026, with fee due Monday 7 December 2026 by 2:00 PM. The 7th MBBS list for Federal Medical College (FMC), Islamabad and the 7th BDS list for the School of Dentistry (SOD), Islamabad are both dated Friday 4 December 2026, with fee due Tuesday 8 December 2026 by 2:00 PM. All three lists were verified live on the official SZABMU news pages on Sunday 6 December 2026. This guide shows you exactly where to check your name, how to read your row, what paying late costs you, and how the separate private-sector track — provisional list 3 December, first selected list due Monday 7 December, BDS applications extended to Tuesday 15 December — fits alongside. One honesty note up front: the official list files themselves were not read for this post, so no closing aggregate or candidate count is printed here. A missing number is honest; a guessed number would be a disservice.",
+    sections: [
+      {
+        heading: "What SZABMU displayed: the 6th and 7th lists, college by college",
+        paragraphs: [
+          "SZABMU admits students to three federal public-sector institutions: Federal Medical College (FMC), Islamabad and Shaikh Khalifa Bin Zayed Al-Nahyan Medical and Dental College (SKZMDC), Lahore for MBBS, and the School of Dentistry (SOD), Islamabad for BDS. Unlike UHS or KMU, SZABMU does not publish one combined list — each college gets its own numbered merit list, round by round, on the university news site at szabmu.edu.pk. The official Admission Updates page shows the full cadence this session: 1st lists on 12-13 November 2026, 2nd lists on 16-17 November, 3rd lists on 19-20 November, 4th lists on 23-24 November, 5th lists on 26-27 November, 6th lists on 30 November to 1 December, and now the 7th lists on 3-4 December.",
+          "The 7th round, verified on the official news pages, is: 7th Merit List of MBBS for SKZMDC, Lahore, dated Thursday 3 December 2026; 7th Merit List of MBBS for Federal Medical College, Islamabad, dated Friday 4 December 2026; and 7th Merit List of BDS for School of Dentistry, Islamabad, dated Friday 4 December 2026. The 6th round immediately before it was SKZMDC on Monday 30 November, FMC on Tuesday 1 December, and SOD on Tuesday 1 December. Each list notice carries the same standard conditions: the list is based on data entered by candidates, provisional admission is subject to verification of original documents by the college, and if more than one candidate is equal up to four decimals, the candidate older in age stands higher in merit. SZABMU also displayed a Provisional Merit List for Persons with Different Abilities for MBBS and BDS admission session 2026-27 on Thursday 3 December 2026 — a separate list for that category, not part of the three general 7th lists.",
+        ],
+        list: [
+          "SKZMDC Lahore (MBBS) 7th list: Thursday 3 December 2026 — fee by Monday 7 December, 2:00 PM.",
+          "FMC Islamabad (MBBS) 7th list: Friday 4 December 2026 — fee by Tuesday 8 December, 2:00 PM.",
+          "School of Dentistry Islamabad (BDS) 7th list: Friday 4 December 2026 — fee by Tuesday 8 December, 2:00 PM.",
+          "6th lists for reference: SKZMDC 30 November; FMC and SOD 1 December 2026.",
+        ],
+      },
+      {
+        heading: "How to check whether your name is on a 7th list",
+        paragraphs: [
+          "Check on the official SZABMU website, not on a forwarded file or a screenshot. Open the Admission Updates page at szabmu.edu.pk/news/admission-updates and click the list for your college and programme — the three 7th-list entries sit at the top of that page, dated 3 and 4 December 2026. Each news page carries the official notice text and a link to the list file itself. Search the file for your name and your application identity exactly as you entered them, and check the correct college: an MBBS applicant for SKZMDC Lahore must look in the SKZMDC list, not the FMC list, even though both are SZABMU MBBS lists. BDS applicants check only the School of Dentistry list.",
+          "Read your full row, not just your name. Confirm your aggregate matches the figure you calculated from your Matric, FSc, and MDCAT marks, and that your quota category is the one you applied under. The notices state plainly that mere figuring in the order of merit confers no right if a candidate is otherwise found ineligible on detection of any error, mistake, fraud, or misrepresentation at any stage — so an aggregate that looks too high is a problem to report, not a gift to accept. Each 7th-list notice allowed queries, objections, or reservations only within 24 hours of issuance, by email to the address given on the notice, with no query entertained afterwards. For the SKZMDC list dated 3 December and the FMC and SOD lists dated 4 December, that 24-hour window has already closed as of Sunday 6 December — if you find a genuine error now, contact the college and the university through their official channels immediately and keep your evidence, but do not assume the list can still be changed.",
+        ],
+      },
+      {
+        heading: "The fee deadlines: 7 December for SKZMDC, 8 December for FMC and SOD",
+        paragraphs: [
+          "This is the section that decides whether a selection becomes an admission. The SKZMDC 7th-list notice advises selected candidates to deposit their fee on or before Monday 7 December 2026 at 2:00 PM to Shaikh Khalifa Bin Zayed Al-Nahyan Medical and Dental College, Lahore. The FMC notice advises deposit on or before Tuesday 8 December 2026 at 2:00 PM to Federal Medical College, Islamabad, and the SOD notice advises deposit on or before Tuesday 8 December 2026 at 2:00 PM to the School of Dentistry, Islamabad. In each case the notice states the consequence in the same words: otherwise the provisional admission will be cancelled and the next merit list will be generated. Note the payee: you pay the college named in your list, not SZABMU centrally — SKZMDC candidates pay in Lahore, FMC and SOD candidates pay in Islamabad.",
+          "Two practical warnings. First, these are afternoon deadlines, not end-of-day deadlines: 2:00 PM means 2:00 PM, and a payment started at 1:55 PM that settles late is a cancelled seat. Second, the notices checked for this guide do not print a fee amount, so this guide prints none either — your amount and payment method come from the college and your admission instructions, and any figure quoted to you by a third party should be confirmed with the college office before you pay. Keep every receipt and screenshot until your admission is finalized and your original documents are verified, because provisional admission is expressly subject to that verification. If you were selected in an earlier round, already paid, and do not appear on the 7th list, that alone does not cancel your seat — the 7th lists fill seats left vacant by non-payment and cancellation, so confirm your standing with your college rather than panicking over an absent name.",
+        ],
+      },
+      {
+        heading: "Why there is a 7th list at all: how SZABMU rounds work",
+        paragraphs: [
+          "Seven rounds in under a month sounds chaotic until you see the mechanism. Each numbered list offers the seats still vacant at that college to the next candidates in merit order. Candidates who do not deposit the fee by the stated deadline lose the provisional admission, and their seats flow into the next list. Candidates whose documents fail verification, or who are found ineligible, also free seats. SZABMU therefore keeps issuing numbered lists — 1st, 2nd, 3rd, and so on — until the seats are filled by candidates who actually pay and join. The rhythm this session has been roughly one round every three to four days per college, which is why the 7th lists arrived on 3-4 December, barely three weeks after the 1st lists on 12-13 November.",
+          "For a candidate still waiting, the honest reading is this: every round reaches a little further down the merit order than the round before, because the seats on offer are the ones earlier candidates declined or lost. But nobody — including this site — can tell you how far the next round will reach, because that depends on how many 7th-list candidates pay by 7 and 8 December, which is unknowable today. No date for an 8th list has been announced on the pages checked for this guide, and this guide invents none. What bounds the process from outside is the PMDC admission framework for 2026-27, under which public-sector medical merit lists run to mid-December and final admissions close by the end of December — so expect the remaining SZABMU rounds, if any, to stay inside December, and check the Admission Updates page rather than any predicted date on social media.",
+        ],
+      },
+      {
+        heading: "The private-sector track: provisional list out, first selected list due 7 December",
+        paragraphs: [
+          "Do not confuse the federal public lists above with SZABMU's separate private-sector admissions. The private track covers the affiliated private medical and dental colleges in Islamabad — including Islamabad Medical and Dental College, Rawal, and HBS — through the portal at admission.szabmu.edu.pk/private/. Applications on that track closed on 27 November 2026 for MBBS, the provisional merit list for private sector medical colleges was displayed on Thursday 3 December 2026, and the complaints deadline shown with it was Saturday 5 December 2026 before 4:00 PM — now closed. The first selected list on the private track is scheduled for Monday 7 December 2026 under the admission notice; checked on Sunday 6 December, it had not appeared early on the SZABMU news pages, and the private portal itself shows only a login screen, with no merit lists publicly displayed without login.",
+          "One private-track change matters if you missed the November window: the private portal notice states that the last date for submission of online applications for BDS Admissions 2026-27 has been extended till Tuesday 15 December 2026 at 6:00 PM. Read that carefully — the extension shown is for BDS applications; this guide does not extend it to MBBS, because the notice does not. If you are a private-track applicant, your checking route is your portal login plus the SZABMU news pages; if you are a public-track applicant waiting on FMC, SKZMDC, or SOD, the private lists do not concern your seat, and applying to one track never entered you in the other. Our earlier guides walk through both tracks step by step: the SZABMU private application guide and the private merit list checking guide are linked from the guides index on this site.",
+        ],
+      },
+      {
+        heading: "Worked example: verify your SZABMU aggregate before you judge your chances",
+        paragraphs: [
+          "SZABMU merit uses the PMDC formula Matric 10 percent plus FSc 40 percent plus MDCAT 50 percent, with the MDCAT scored out of 180. Take a student with 1050 out of 1100 in Matric, 1020 out of 1100 in FSc, and 158 out of 180 in MDCAT. Matric contributes 1050 divided by 1100 times 10, which is 9.5455. FSc contributes 1020 divided by 1100 times 40, which is 37.0909. MDCAT contributes 158 divided by 180 times 50, which is 43.8889. The final aggregate is 90.5253 percent. If the aggregate printed beside your name on a SZABMU list differs from your own calculation by more than rounding, that difference — not your rank — is the first thing to query with the university, with your result cards as evidence.",
+          "Now run the same numbers backwards, because that is how you judge a waiting position honestly. This student's boards supply 46.6364 points. To reach an aggregate of 92.0000, the MDCAT must supply 45.3636 points, which means 164 marks out of 180. The leverage is exact: one MDCAT mark is worth about 0.2778 aggregate points, roughly seven to eight FSc marks, which is why two candidates with identical boards can sit several merit positions apart. Remember also the tie-break printed on every 7th-list notice: candidates equal up to four decimals are ranked with the older candidate higher — so at the margin, date of birth, not effort, can decide who is called first. Run your own figures through the free merit calculators on this site before drawing any conclusion about your chances, and never compare your aggregate against a closing figure quoted without a source: this guide deliberately prints no 7th-list closings, because the official list files were not read for it.",
+        ],
+      },
+      {
+        heading: "If your name is not on the 7th list: what to do this week",
+        paragraphs: [
+          "First, confirm you looked in the right place: the correct college list, the correct programme, and the official news page rather than a forwarded copy. Second, check your aggregate arithmetic once more against the worked example above — a miscalculated aggregate is the most common reason a candidate believes a list is wrong. Third, keep watching the Admission Updates page: if 7th-list candidates miss the 7 and 8 December fee deadlines, their seats generate a further list, and SZABMU's pattern this session is to publish each new round on that page without individual call letters. Watch your registered email, including spam, as well — but treat the official page as the record.",
+          "Fourth, judge your position honestly and keep parallel options open. If your aggregate sits well below where earlier rounds have been selecting, waiting on SZABMU alone is a gamble: the private-sector track has its first selected list due 7 December and BDS applications open until 15 December, NUMS MBBS upgradation rounds are still running with a fee deadline of Tuesday 8 December before 9:00 AM for its second list, and UHS public and private third-list candidates face a Tuesday 8 December 5:00 PM deadline — each of those deadlines frees or fills seats across the whole system this week. Our guides to the NUMS second selection list and the UHS third selection list on this site explain those rounds in full. Finally, a standing warning that applies in every admission season: SZABMU publishes lists; it does not sell seats. Anyone promising to place your name on a merit list for money is running a fraud — pay fees only to the college named in your official list notice, through its official channel.",
+        ],
+      },
+      {
+        heading: "Page notes: what we know, what we refuse to guess",
+        paragraphs: [
+          "Known and verified live on Sunday 6 December 2026 for this guide: the three 7th-list titles and dates on the official SZABMU Admission Updates page (SKZMDC 3 December; FMC and SOD 4 December); the fee deadlines printed on each official notice (SKZMDC Monday 7 December 2026 by 2:00 PM; FMC and SOD Tuesday 8 December 2026 by 2:00 PM); the 24-hour objection rule and the four-decimal age tie-break on each notice; the 6th-list dates (30 November and 1 December) and the full 1st-to-7th cadence; the private provisional list dated 3 December with complaints closing 5 December at 4:00 PM; the private first selected list scheduled for 7 December and not yet displayed when checked; and the private BDS application extension to 15 December 2026 at 6:00 PM shown on the private portal.",
+          "Unknown and therefore unpublished here: every 7th-list closing aggregate and candidate count, because the official list files linked from the notices were not read for this post; any fee amount, because the notices checked do not print one; any 8th-list date, because SZABMU has announced none on the pages checked; the SKZMDC and SOD fee deadlines for any future round; and the contents of the private first selected list, which is due 7 December and did not exist when this guide was verified. The moment SZABMU displays the next list, this guide will be followed by a new post with the real, verified facts. A missing number on this page is honesty; a guessed number anywhere would be a disservice to every student reading it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is the SZABMU 7th merit list 2026 out?",
+        answer: "Yes. SZABMU displayed the 7th MBBS list for SKZMDC Lahore dated Thursday 3 December 2026, and the 7th MBBS list for Federal Medical College Islamabad and 7th BDS list for School of Dentistry Islamabad dated Friday 4 December 2026, all on the official Admission Updates page at szabmu.edu.pk/news/admission-updates.",
+      },
+      {
+        question: "How do I check the SZABMU 7th merit list?",
+        answer: "Open szabmu.edu.pk/news/admission-updates, click the 7th-list entry for your college (SKZMDC, FMC, or School of Dentistry), and open the list file linked from that official news page. Search for your name and verify your aggregate and quota category. Do not rely on forwarded copies.",
+      },
+      {
+        question: "What is the fee deadline for the SZABMU 7th list?",
+        answer: "SKZMDC Lahore: Monday 7 December 2026 by 2:00 PM, payable to SKZMDC Lahore. FMC Islamabad and School of Dentistry Islamabad: Tuesday 8 December 2026 by 2:00 PM, payable to the respective college. Missing the deadline cancels the provisional admission and the seat goes to the next list.",
+      },
+      {
+        question: "What is the closing merit of the SZABMU 7th list?",
+        answer: "This guide does not print one, deliberately: the official list files were not read for this post, and no closing aggregate was verified. Check the official list for your college on szabmu.edu.pk — any closing figure quoted elsewhere without the official list behind it should be treated as unverified.",
+      },
+      {
+        question: "Can I still object to the SZABMU 7th merit list?",
+        answer: "Each 7th-list notice allowed queries or objections only within 24 hours of issuance, by email to the address on the notice. For lists dated 3-4 December 2026 that window has closed. If you find a genuine error, contact the college and university through official channels immediately with your documents as evidence.",
+      },
+      {
+        question: "My name is not on the 7th list. Can I still get a seat?",
+        answer: "Possibly, with no guarantee. Seats left vacant by candidates who miss the 7 and 8 December fee deadlines generate a further list, and SZABMU has issued rounds every few days this session. No 8th-list date has been announced. Keep checking the official Admission Updates page and keep parallel options open.",
+      },
+      {
+        question: "When is the SZABMU private first selected list 2026?",
+        answer: "It is scheduled for Monday 7 December 2026 under the private admission notice. The private provisional list was displayed 3 December 2026 with complaints closing 5 December at 4:00 PM. Checked on 6 December, the first selected list had not appeared early. Private BDS applications are extended to 15 December 2026 at 6:00 PM.",
+      },
+      {
+        question: "How is the SZABMU aggregate calculated?",
+        answer: "Aggregate = (Matric divided by total times 10) + (FSc divided by total times 40) + (MDCAT divided by 180 times 50). Example: 1050/1100, 1020/1100 and 158/180 give 90.5253%. One MDCAT mark equals about 0.2778 aggregate points. Ties equal to four decimals rank the older candidate higher.",
+      },
+    ],
+    relatedCalculators: ["kemu", "duhs", "nums"],
+  },
 ];
