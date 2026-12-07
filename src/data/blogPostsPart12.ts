@@ -528,4 +528,151 @@ export const BLOG_POSTS_PART12: BlogPost[] = [
     ],
     relatedCalculators: ["kemu", "duhs", "nums"],
   },
+  {
+    slug: "how-to-calculate-lumhs-aggregate",
+    image: "/blog/how-to-calculate-lumhs-aggregate.svg",
+    imageAlt: "LUMHS aggregate 2026 illustration — Matric 10%, FSc 40%, MDCAT 50% formula badges",
+    title: "How to Calculate LUMHS Aggregate 2026: MBBS/BDS Merit Formula, Worked Examples & District Merit Explained",
+    description:
+      "LUMHS MBBS/BDS aggregate 2026 = Matric 10% + FSc 40% + MDCAT 50% (out of 180) — the official Sindh prospectus formula, the prospectus's own worked example, a second worked example, target-score tables, eligibility floors, district merit and the BS 50/50 formula.",
+    category: "Guides",
+    date: "December 2026",
+    readTime: "7 min read",
+    intro:
+      "If you are applying for MBBS or BDS at Liaquat University of Medical & Health Sciences (LUMHS), Jamshoro, your whole admission comes down to one number: the aggregate. LUMHS uses the same formula as the rest of Sindh — Matric 10%, FSc (Pre-Medical) 40% and MDCAT 50% — set out in the Sindh MBBS & BDS Prospectus that LUMHS publishes, and fixed nationally by the PMDC (Admissions, Curriculum and Conduct) Regulations 2026. The formula itself is simple. What catches students out is everything around it: the wrong Matric total, the wrong MDCAT total for an older score, the eligibility floors, and the fact that in Sindh you compete only against candidates from your own district. This guide works through the official formula, the prospectus's own worked example, a second example with typical marks, and the target MDCAT score for every aggregate you might be aiming at. Every figure below is verified; where a number does not exist yet, this page says so instead of inventing one.",
+    sections: [
+      {
+        heading: "The LUMHS formula in one line",
+        paragraphs: [
+          "Aggregate = (Matric obtained ÷ Matric total × 10) + (FSc obtained ÷ FSc total × 40) + (MDCAT obtained ÷ 180 × 50). Matric counts 10%, your full FSc (Pre-Medical) counts 40%, and MDCAT counts 50% — half your merit comes from the entry test. MDCAT is scored out of 180 for the 2025 and 2026 tests; if you are using an MDCAT 2024 score, that test was out of 200, so divide by 200, not 180.",
+          "This is not a LUMHS-only invention. The Sindh MBBS & BDS Prospectus — the common prospectus used by LUMHS, JSMU, DUHS and SMBBMU — prints exactly this split, and the PMDC Regulations 2026 (regulation 6(3)) fix the same 10/40/50 weights for every public and private medical and dental college in Pakistan. Our DUHS aggregate guide and our MDCAT aggregate formula guide use the same weights; what changes between universities is the test, the rounding and the seat rules, not the arithmetic.",
+        ],
+      },
+      {
+        heading: "The prospectus's own worked example — 59.147%",
+        paragraphs: [
+          "The Sindh prospectus prints its own example, and it is worth following because it shows how the rounding works. A candidate with 650 out of 850 in Matric, 60.000% in HSSC and 99 out of 180 in MDCAT: Matric contributes 650 ÷ 850 × 10 = 7.647. HSSC contributes 60.000 ÷ 100 × 40 = 24.000. MDCAT contributes 99 ÷ 180 × 50 = 27.500. Final aggregate: 59.147%.",
+          "Two things to notice. First, the Matric total is 850, not 1100 — the prospectus example uses the total on that candidate's own certificate, and so must you: whatever total your Matric certificate shows is the one you divide by. Second, LUMHS rounds the aggregate to five decimal places, so keep all five decimals in your own calculation and do not round the parts early — a candidate at 59.14651% and one at 59.14749% are different candidates on the list.",
+        ],
+      },
+      {
+        heading: "Calculate your own aggregate in three steps",
+        paragraphs: [
+          "Step one, convert each result to a percentage: Matric obtained divided by Matric total, times 100; FSc obtained divided by FSc total, times 100; MDCAT obtained divided by its total (180 for 2025/2026, 200 for 2024), times 100. Step two, apply the weights: multiply the Matric percentage by 0.10, the FSc percentage by 0.40 and the MDCAT percentage by 0.50. Step three, add the three weighted parts. The sum is your aggregate, to five decimal places.",
+          "Use your full FSc result — Part-I plus Part-II — not Part-I alone. Medical admission in Sindh, as everywhere in Pakistan, uses the complete Intermediate result. And if you hold O-Level/A-Level qualifications, use the equivalence marks on your IBCC certificate in place of Matric and FSc, exactly as the prospectus directs.",
+        ],
+        list: [
+          "Matric part = (Matric obtained ÷ Matric total) × 10",
+          "FSc part = (FSc obtained ÷ FSc total) × 40",
+          "MDCAT part = (MDCAT obtained ÷ 180) × 50 — divide by 200 for an MDCAT 2024 score",
+          "Aggregate = Matric part + FSc part + MDCAT part, to five decimal places",
+        ],
+      },
+      {
+        heading: "Worked example: a typical Sindh applicant — 89.16162%",
+        paragraphs: [
+          "Take a student with 980 out of 1100 in Matric, 1000 out of 1100 in FSc and 158 out of 180 in MDCAT 2026. Matric contributes 980 ÷ 1100 × 10 = 8.90909. FSc contributes 1000 ÷ 1100 × 40 = 36.36364. MDCAT contributes 158 ÷ 180 × 50 = 43.88889. Final aggregate: 89.16162%.",
+          "Read the leverage in that example. One MDCAT mark is worth 50 ÷ 180 = 0.2778 aggregate points, while one FSc mark (out of 1100) is worth 40 ÷ 1100 = 0.0364 points — so a single MDCAT mark is worth about 7.6 FSc marks. Ten extra FSc marks move you 0.3636 points; ten extra MDCAT marks move you 2.7778. If your MDCAT is already taken, your merit is largely decided; if you are choosing between improving FSc and retaking MDCAT, the test is where the points are.",
+        ],
+      },
+      {
+        heading: "Work backwards: the MDCAT score your target needs",
+        paragraphs: [
+          "The most useful calculation is the reverse one: with your board marks fixed, what MDCAT score do you need? Keep the same board marks as the example above — 980 out of 1100 in Matric and 1000 out of 1100 in FSc, worth 8.90909 + 36.36364 = 45.27273 points before MDCAT. To reach 85% you need 39.72727 points from MDCAT, which is 144 marks out of 180 (143 gives 84.9949%, just short). To reach 88% you need 154 marks. To reach 90% you need 162 marks (161 gives 89.9949%, just short). To reach 92% you need 169 marks.",
+          "Do the same subtraction with your own marks: target aggregate minus your Matric part minus your FSc part, then divide by 50 and multiply by 180, and round up to the next whole mark. If the number it gives you is above 180, that target is out of reach with those board marks — no MDCAT score can close the gap, and the honest answer is to aim at a lower target or a different seat category. Our NUMS aggregate guide and KMU aggregate guide use the same backwards method, because it is the only calculation that tells you what to do next.",
+        ],
+      },
+      {
+        heading: "Eligibility floors — pass them first",
+        paragraphs: [
+          "An aggregate above the closing merit means nothing if you fail a floor, because the floors are hard cut-offs. For MBBS at LUMHS you need at least 60% in HSSC (Pre-Medical) — unadjusted, with no grace marks, which is 660 out of 1100 — and at least 55% in MDCAT, which is 99 out of 180. For BDS the MDCAT floor is 50%, or 90 out of 180, with the same 60% HSSC floor. A candidate below any floor is ineligible even with a strong aggregate from the other two components.",
+          "You also need a Sindh Permanent Residence Certificate (PRC, Form-C) for the district you are tagged to, because LUMHS seats are district seats. MDCAT scores from 2024, 2025 and 2026 are accepted for the 2026-27 session — the 2024 score is converted as a percentage (out of 200), so a 191 out of 200 and a 172 out of 180 are compared as 95.50% and 95.56%, not as raw marks. Check the prospectus for the exact documents list before you apply; a missing PRC or equivalence certificate is the most common reason a good aggregate never becomes a seat.",
+        ],
+      },
+      {
+        heading: "District merit — you compete only with your own district",
+        paragraphs: [
+          "This is the part of LUMHS admission that surprises Punjab and KP applicants most. LUMHS admits MBBS students on district merit: you compete only with applicants from your own district, for the seats tagged to that district. A strong aggregate in one district and the same aggregate in another district can mean a seat in the first and a waiting list in the second, because each district has its own closing merit.",
+          "Sindh's public colleges are processed by zone: Jinnah Sindh Medical University (JSMU) processes Karachi Division, LUMHS Jamshoro processes its tagged districts in interior Sindh, and SMBBMU Larkana processes its own zone, all under the common Sindh prospectus. Your district of domicile decides which processing university handles you — you do not choose it. That is also why this guide prints no single LUMHS closing merit: there is no one number, and no verified 2026-27 district-wise closing has been published yet. Compare your aggregate only against your own district's previous closing, and treat any single LUMHS closing figure quoted online without a district attached as unverified.",
+        ],
+      },
+      {
+        heading: "Rounding and the tie-break",
+        paragraphs: [
+          "LUMHS rounds every percentage calculation to five decimal places, as the Sindh prospectus states: all calculation in percentages will be rounded up to five decimal points. Two candidates can sit within a hundredth of a point of each other, and the list orders them by the full five-decimal figure — so do your own arithmetic to five decimals too, and do not trust a calculator that rounds to two.",
+          "If two MBBS/BDS candidates are equal to five decimal places, the older candidate ranks higher. It is a small rule that only matters at the exact cut-off, but at the cut-off it is the whole decision — and it is decided by date of birth, not by any test score. Keep your CNIC and birth record consistent with what you submitted, because a mismatch there can move you below a candidate you actually tied with.",
+        ],
+      },
+      {
+        heading: "BS programmes use a different formula — 50/50",
+        paragraphs: [
+          "Do not apply the MBBS formula to a BS programme. For LUMHS undergraduate BS programmes — DPT, Pharm-D, BS Nursing, MLT, Radiology, Forensic Biology, Physician Associate, Occupational Therapy, Audiology, Psychology, Health Informatics, Biomedical Engineering and others — merit is 50% HSSC plus 50% LUMHS entry test, a computer-based test (CBT) run by the university. Matric does not count at all for BS programmes.",
+          "Worked example from the university's own pattern: HSSC 900 out of 1100 is 81.8182%, worth 40.9091 points; a LUMHS test score of 70 out of 100 is worth 35.000 points; total merit 75.9091%. The leverage is different here too: one test mark (out of 100) is worth 0.50 points, against 0.4545 points for ten HSSC marks — the entry test and the board result carry almost equal weight per mark, so neither can be ignored. Confirm the test total and the exact weightage for your programme on the LUMHS undergraduate admission page before you calculate, because BS weightages are set programme by programme.",
+        ],
+      },
+      {
+        heading: "Five mistakes that cost students seats",
+        paragraphs: [
+          "First, dividing Matric by 1100 when your certificate total is 850 or 1050 — the prospectus example itself uses 850, and the wrong total silently shifts your aggregate by whole points. Second, using FSc Part-I alone instead of the full Part-I plus Part-II result. Third, dividing an MDCAT 2024 score by 180: that test was out of 200, and dividing by 180 inflates the score by more than 11%. Fourth, forgetting the floors — a 95% aggregate built on a 59% FSc is still an ineligible application. Fifth, comparing your aggregate against another province's closing merit: Punjab's UHS closing, KP's KMU closing and Sindh's district closings are different lists for different seats, and none of them predicts your district.",
+        ],
+        list: [
+          "Use the Matric total printed on YOUR certificate (850, 1050 or 1100 — not a guessed 1100)",
+          "Use full FSc (Part-I + Part-II), never Part-I alone",
+          "Divide MDCAT 2024 scores by 200; divide MDCAT 2025/2026 scores by 180",
+          "Check the 60% FSc and 55% MBBS / 50% BDS MDCAT floors before anything else",
+          "Compare only against your own district's closing — never against Punjab or KP numbers",
+        ],
+      },
+      {
+        heading: "Page notes: what we know, what we refuse to guess",
+        paragraphs: [
+          "Known and verified: the 10/40/50 formula with MDCAT out of 180, from the Sindh MBBS & BDS Prospectus published by LUMHS and from the PMDC Regulations 2026, regulation 6(3), checked against current admission guides on 7 December 2026; the prospectus's own worked example (650/850, 60%, 99/180 → 59.147%); the eligibility floors of 60% HSSC (unadjusted) and 55% MBBS / 50% BDS in MDCAT; MDCAT 2024, 2025 and 2026 accepted, with the 2024 total of 200; district merit within tagged districts with a Sindh PRC; rounding to five decimals and the older-candidate tie-break; and the BS formula of 50% HSSC + 50% LUMHS entry test with no Matric weight.",
+          "Not published, so not printed here: any 2026-27 LUMHS closing aggregate, overall or district-wise; district-wise seat counts for 2026-27; the 2026-27 LUMHS merit-list display dates; the per-programme BS test totals and dates; and any fee figure. The first real closing numbers will come from the LUMHS merit lists themselves when they are displayed, and we will update this page when they are published. Check the lists only on lumhs.edu.pk and the official Sindh admission channels — a forwarded screenshot is not a list.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the LUMHS aggregate formula for MBBS 2026?",
+        answer:
+          "Matric 10% + FSc (Pre-Medical) 40% + MDCAT 50%, with MDCAT scored out of 180 for the 2025 and 2026 tests (out of 200 for MDCAT 2024). Aggregate = (Matric ÷ total × 10) + (FSc ÷ total × 40) + (MDCAT ÷ 180 × 50). It is the Sindh prospectus formula, fixed nationally by the PMDC Regulations 2026.",
+      },
+      {
+        question: "What MDCAT score do I need for LUMHS MBBS?",
+        answer:
+          "It depends on your board marks and your district, because LUMHS admits on district merit. With 980/1100 in Matric and 1000/1100 in FSc, you need 144 marks out of 180 for an 85% aggregate, 154 for 88%, 162 for 90% and 169 for 92%. The MDCAT floor for MBBS is 55% (99 out of 180) — below that you are ineligible whatever your aggregate.",
+      },
+      {
+        question: "What is the minimum FSc percentage for LUMHS MBBS?",
+        answer:
+          "At least 60% in HSSC (Pre-Medical), unadjusted and with no grace marks — 660 out of 1100. The same 60% floor applies to BDS. A candidate below 60% in FSc is ineligible even with a high MDCAT score.",
+      },
+      {
+        question: "How does district merit work at LUMHS?",
+        answer:
+          "You compete only with applicants from your own district, for the seats tagged to that district. LUMHS Jamshoro is the processing university for its tagged districts in interior Sindh; JSMU processes Karachi Division and SMBBMU processes its own zone. Each district has its own closing merit, so there is no single LUMHS closing figure.",
+      },
+      {
+        question: "Does Matric count for LUMHS BS programmes?",
+        answer:
+          "No. For BS programmes such as DPT, Pharm-D, BS Nursing, MLT and Radiology, merit is 50% HSSC + 50% LUMHS entry test (computer-based test). Matric carries no weight. Example: HSSC 900/1100 and a test score of 70/100 give 40.9091 + 35.000 = 75.9091%.",
+      },
+      {
+        question: "Can I use my MDCAT 2024 or 2025 score for LUMHS?",
+        answer:
+          "Yes — MDCAT scores from 2024, 2025 and 2026 are accepted for the 2026-27 session. Scores are converted to percentages first, so divide a 2024 score by 200 and a 2025 or 2026 score by 180. A 191/200 (2024) and a 172/180 (2026) are compared as 95.50% and 95.56%.",
+      },
+      {
+        question: "What is the LUMHS closing merit for MBBS 2026?",
+        answer:
+          "This guide does not print one, deliberately: no verified 2026-27 LUMHS closing aggregate — overall or district-wise — has been published yet, and LUMHS closes district by district, so a single number would be misleading anyway. Compare your aggregate only against your own district's previous closing, and check the official LUMHS merit lists when they are displayed.",
+      },
+      {
+        question: "Where do I check the LUMHS merit list?",
+        answer:
+          "On the LUMHS website, lumhs.edu.pk, in the admissions section, and through the official Sindh admission channels. Search the list by your form number or CNIC rather than by name, save a copy of your row the day you find it, and do not trust forwarded screenshots — only the university's own list counts.",
+      },
+    ],
+    relatedCalculators: ["duhs", "kemu", "nums"],
+  },
 ];
