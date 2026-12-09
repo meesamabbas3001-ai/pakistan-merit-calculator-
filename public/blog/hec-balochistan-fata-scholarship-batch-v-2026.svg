@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a5f"/>
+      <stop offset="0.55" stop-color="#14532d"/>
+      <stop offset="1" stop-color="#166534"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="80" r="190" fill="#fde68a" opacity="0.12"/>
+  <circle cx="80" cy="570" r="210" fill="#86efac" opacity="0.10"/>
+  <circle cx="1080" cy="520" r="90" fill="#ffffff" opacity="0.06"/>
+  <text x="70" y="100" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#fde68a" letter-spacing="3">HEC · PHASE-III · BATCH-V · 2026-27</text>
+  <text x="70" y="178" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="bold" fill="#ffffff">Balochistan &amp; FATA</text>
+  <text x="70" y="246" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="bold" fill="#ffffff">Scholarship 2026</text>
+  <text x="70" y="306" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#d1fae5">1,000 undergraduate scholarships — who qualifies,</text>
+  <text x="70" y="346" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#d1fae5">what it pays and how to apply before it closes</text>
+  <rect x="70" y="390" width="330" height="62" rx="31" fill="#f59e0b"/>
+  <text x="235" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#1f2937">CLOSES 14 DEC 2026</text>
+  <rect x="420" y="390" width="330" height="62" rx="31" fill="#ffffff" opacity="0.15"/>
+  <text x="585" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">1,000 SEATS</text>
+  <rect x="770" y="390" width="360" height="62" rx="31" fill="#ffffff" opacity="0.15"/>
+  <text x="950" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">FEE Rs 2,000</text>
+  <rect x="70" y="490" width="1060" height="72" rx="16" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.25"/>
+  <text x="600" y="522" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#ecfdf5">Up to Rs 200,000 a year + Rs 12,000 a month living allowance</text>
+  <text x="600" y="550" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#fde68a">Funding only — it does not get you an admission seat</text>
+</svg>
