@@ -304,4 +304,162 @@ export const BLOG_POSTS_PART13: BlogPost[] = [
     ],
     relatedCalculators: ["nums", "kemu", "duhs"],
   },
+  {
+    slug: "szabmu-8th-merit-list-fmc-sod-2026-results",
+    image: "/blog/szabmu-8th-merit-list-fmc-sod-2026-results.svg",
+    imageAlt: "SZABMU 8th merit list 2026 results illustration — FMC and SOD lists out 8 December, fee deadline 11 December 1 PM",
+    title: "SZABMU 8th Merit List 2026 Results (8 December): FMC & SOD Fee Deadline 11 December 1 PM",
+    description:
+      "SZABMU displayed the 8th MBBS merit list for Federal Medical College and the 8th BDS list for the School of Dentistry on Tuesday 8 December 2026 — fee by Friday 11 December 1:00 PM. How to check both lists, what the 24-hour objection rule means now, and the NUMS 3rd list and UHS quota 2nd list that landed the same day.",
+    category: "Guides",
+    date: "December 2026",
+    readTime: "7 min read",
+    intro:
+      "Tuesday 8 December 2026 was the busiest list day of the week so far: SZABMU displayed its 8th MBBS merit list for Federal Medical College (FMC), Islamabad, and its 8th BDS merit list for the School of Dentistry (SOD), Islamabad — both with a fee deadline of Friday 11 December 2026 at 1:00 PM. The same day, NUMS published its 3rd MBBS selection list and UHS displayed its 2nd quota selection list. If your name is on the FMC or SOD 8th list, the next step is simple and urgent: pay the fee by 1:00 PM on Friday 11 December, or the provisional admission is cancelled and the seat passes to the next candidate. This guide explains both SZABMU lists, how to check them, what the closed objection window means, and what the two other 8 December lists changed for everyone still waiting.",
+    sections: [
+      {
+        heading: "What happened on Tuesday 8 December 2026",
+        paragraphs: [
+          "SZABMU posted two new items on its official Admission Updates page (szabmu.edu.pk/news) on 8 December: the 8th MBBS merit list for Federal Medical College, Islamabad, and the 8th BDS merit list for the School of Dentistry, Islamabad. Both were verified on the official news page on the morning of Thursday 10 December 2026, and both carry the same fee deadline: Friday 11 December 2026 at 1:00 PM.",
+          "These are selection lists, not rankings. The candidates named on them hold a provisional admission to FMC or SOD, provided they pay the fee by the deadline and their original documents verify. That is different from the private-sector 2nd provisional list of 7 December, which allots no college and asks for no fee — read the rest of this guide before you pay anything, and check which list your name is actually on.",
+          "The round cadence tells you where the season stands. The 6th lists came on 30 November–1 December, the 7th on 3–4 December, the SKZMDC 8th on 7 December, and now the FMC and SOD 8th lists on 8 December. Each round gives roughly three days to pay. If you are not on an 8th list, the 9th lists follow the same pattern after the 11 December 1:00 PM deadline — keep checking szabmu.edu.pk/news rather than asking in groups.",
+        ],
+        list: [
+          "8th MBBS merit list for Federal Medical College, Islamabad — displayed Tuesday 8 December 2026; fee by Friday 11 December 2026, 1:00 PM.",
+          "8th BDS merit list for the School of Dentistry, Islamabad — displayed Tuesday 8 December 2026; fee by Friday 11 December 2026, 1:00 PM.",
+          "SKZMDC 8th-list fee deadline — TODAY, Thursday 10 December 2026, 2:00 PM (see the last-call section below).",
+          "Also out the same day: NUMS 3rd MBBS selection list and the UHS quota 2nd selection list — both covered below.",
+        ],
+      },
+      {
+        heading: "FMC 8th MBBS list: fee by Friday 11 December, 1:00 PM",
+        paragraphs: [
+          "The notice for the 8th FMC list (dated 08-12-2026) is short and strict: selected candidates are advised to deposit their fee on or before 11-12-2026 at 01:00 PM to Federal Medical College, Islamabad. Otherwise, the notice says, their provisional admission will be cancelled and the next merit list will be generated. The seat then passes to the next candidate in line — there is no grace period in the notice, and no second chance for that round.",
+          "No fee amount is printed in the notice. Pay the amount on your own fee challan or the college's instructions — never a figure from a forwarded message or a WhatsApp group. And remember that the admission is provisional: it is subject to verification of the validity of your original documents, carried out by Federal Medical College itself. Carry your originals, not photocopies, when you go to pay and join.",
+          "The notice also carries the standard SZABMU warning, word for word: this list is based on data entered by candidates and is subject to any correction or modification in case of any bona fide error, omission, lapse, mistake, fraud or misrepresentation that occurs or is brought to the notice of university authorities within due time. Mere figuring in the order of merit does not confer any right of admission if you are otherwise found ineligible on detection of any error, mistake, fraud or misrepresentation at any stage. Your name on the list is the start of the process, not the end of it.",
+        ],
+      },
+      {
+        heading: "School of Dentistry 8th BDS list: same deadline, same rules",
+        paragraphs: [
+          "The SOD notice (also dated 08-12-2026) is the BDS mirror of the FMC one: selected candidates are advised to deposit their fee on or before 11-12-2026 at 01:00 PM to the School of Dentistry, Islamabad. Otherwise the provisional admission will be cancelled and the next merit list will be generated. The same 24-hour objection rule, the same four-decimal tie-break, and the same document-verification condition apply — the verification is carried out by the School of Dentistry itself.",
+          "BDS candidates should not borrow the MBBS fee deadline pattern from another university. SZABMU's public BDS track runs on its own lists: the 6th BDS list came on 1 December, the 7th on 4 December with a fee deadline of 8 December at 2:00 PM, and now the 8th on 8 December with a deadline of 11 December at 1:00 PM. Note the hour: 1:00 PM, not 2:00 PM. The SKZMDC and FMC/SOD 7th-list deadlines were 2:00 PM; this round is 1:00 PM. Arrive with time to spare — a queue at 12:55 PM is not a payment.",
+          "If you are a BDS candidate who also applied for the SZABMU private BDS track, remember it is separate: private BDS applications were extended to Tuesday 15 December 2026 at 6:00 PM on the private portal. The 8th SOD list is the public track only, and paying a public-track fee does not register you for a private-track seat.",
+        ],
+      },
+      {
+        heading: "The 24-hour objection window has already closed",
+        paragraphs: [
+          "Both 8 December notices carry SZABMU's usual rule: any queries, objections or reservations on the merit list may be communicated within 24 hours of issuance of the list, on the email address given in the notice. No query, objection or reservation will be entertained afterwards. The lists were issued on 8 December, so the window closed during Wednesday 9 December — before you read this guide.",
+          "That matters in two directions. If you spotted an error — a wrong aggregate, name, CNIC or domicile — and you did not object in time, the list stands as issued for this round; your remedy is the next list, not a late objection. And if your name is missing, do not spend the fee deadline chasing an objection channel that has closed: use the time to check the list carefully (by form number or CNIC, not name alone) and to keep your documents and fee ready for the 9th list.",
+          "One honest limitation, carried over from our last SZABMU guide: the copies of these notices we read did not show the objection email address in readable form, so this guide does not print an address. Open the notice on the official news page and use the address printed there — never an address forwarded to you by a third party.",
+        ],
+      },
+      {
+        heading: "How to check the FMC and SOD 8th lists",
+        paragraphs: [
+          "Open szabmu.edu.pk/news and find the items titled 8th MERIT LIST OF MBBS FOR FEDERAL MEDICAL COLLEGE, ISLAMABAD and 8TH MERIT LIST OF BDS FOR SCHOOL OF DENTISTRY, ISLAMABAD, both dated 08-12-2026. Open the linked list file (a Google Drive PDF) and search it by your form number or CNIC rather than by name alone — names repeat, and a name search can make you miss your row or read someone else's.",
+          "Read your row carefully: your aggregate is printed to four decimal places, and the tie-break matters — if more than one candidate is equal up to four decimals, the candidate older in age stands higher in merit. Save a copy of the list or a screenshot of your row the day you find it, because each new round replaces the previous list on the page.",
+          "If you are on the list, do these three things before Friday 1:00 PM: first, read the notice itself for the exact payment instructions; second, arrange the fee from your own challan or the college's instructions; third, gather your original documents — Matric and FSc certificates, domicile, CNIC or B-Form, and MDCAT result — because the college verifies originals at joining. A missing original on joining day is the most avoidable way to lose a seat you have already won.",
+        ],
+      },
+      {
+        heading: "SKZMDC fee deadline: TODAY, Thursday 10 December, 2:00 PM",
+        paragraphs: [
+          "Last call for the other 8th list. The 8th MBBS merit list for Shaikh Khalifa Bin Zayed Al-Nahyan Medical and Dental College (SKZMDC), Lahore — displayed on Monday 7 December — carries a fee deadline of today, Thursday 10 December 2026, at 2:00 PM. If your name is on the SKZMDC 8th list and you have not paid yet, pay now: after 2:00 PM the provisional admission is cancelled and the next merit list is generated.",
+          "Do not confuse the two deadlines: SKZMDC is today at 2:00 PM; FMC and SOD are tomorrow at 1:00 PM. If you are on more than one list — it happens, because candidates apply to all three colleges — pay each fee to its own college by its own deadline. Our SZABMU 8th-list guide from 8 December covers the SKZMDC list and the private 2nd provisional list in full.",
+        ],
+      },
+      {
+        heading: "Also out on 8 December: NUMS 3rd selection list",
+        paragraphs: [
+          "NUMS displayed its 3rd MBBS selection list on Tuesday 8 December 2026 — the same day as the SZABMU 8th lists. The official PDF, Third Selection List – Open Merit Seats (MBBS) Session 2026-27, runs to 16 pages across the eight affiliated medical colleges: 599 rows in total, 370 marked New Entry and 229 marked Upgraded From another college. The lowest aggregate shown at each college in this round — a round figure, not a final closing merit — is:",
+        ],
+        list: [
+          "CMH Multan Institute of Medical Sciences — 88.7456 (81 rows, no new entries: every row is an upgrade).",
+          "Quetta Institute of Medical Sciences, open merit (rest of the country) — 88.3136 (15 rows, 3 new).",
+          "CMH Lahore Medical College — 88.3104 (86 rows, 7 new).",
+          "CMH Institute of Medical Sciences, Bahawalpur — 88.0138 (56 rows, 36 new).",
+          "CMH Kharian Medical College — 87.8502 (86 rows, 72 new).",
+          "Wah Medical College — 87.4750 (127 rows, 107 new).",
+          "HITEC Institute of Medical Sciences, Taxila — 87.4500 (94 rows, 91 new).",
+          "Karachi Institute of Medical Sciences — 87.3955 (54 rows, all new entries).",
+        ],
+      },
+      {
+        heading: "NUMS 3rd list: fees, deadlines, and what not to pay",
+        paragraphs: [
+          "The fee rules for the NUMS 3rd round need care, because two different deadlines apply. For the Open Merit 3rd list itself, NUMS has not listed a public deadline on its notice — newly selected candidates must check their own Admission Offer Letter and fee challan on the MBBS merit portal (mbbsmerit.numspak.edu.pk) for their deadline. The NUMS confirmation fee for a new open-merit selection is Rs 250,000, and the college fee is separate.",
+          "The hard deadline that IS published is for the other NUMS list: the first Overseas / Dual National selection list (displayed Monday 7 December) requires the Rs 400,000 NUMS confirmation fee plus college dues, both before 9:00 AM on Friday 11 December 2026. Do not apply open-merit aggregates to that category — it is a separate list with its own fee and deadline.",
+          "If you were upgraded on the 3rd list, do not pay again just because your college changed: NUMS's guidance says the college you were first allotted transfers the fee you paid it — confirm the amount with both colleges and follow your own offer letter. The QIMS Balochistan-domicile 3rd list is also out (23 names, aggregates 85.2409 down to 84.6392 in this round). NUMS expects 8 to 10 lists in all before seats are finally filled under its vacant-seat policy, and no date for a 4th list has been announced. The BDS process starts in the first week of January 2027, with the first BDS selection list on 7 January 2027. Our NUMS 1st- and 2nd-list results guides have the full round-by-round picture.",
+        ],
+      },
+      {
+        heading: "Also out on 8 December: UHS quota 2nd selection list",
+        paragraphs: [
+          "The third list of the day came from UHS Lahore: the 2nd Selection List of Quota MBBS, displayed on the quota portal (quotambbs.uhs.edu.pk) on 8 December 2026, with 214 candidates across the seven reserved categories — ICT, AJK, Gilgit-Baltistan, Balochistan goodwill, ex-FATA goodwill, and the two HEC tracks. The top of the list reads: Itfa Javed, 97.2889% (AJK, Bhimber), upgraded within Rawalpindi Medical College; Ayesha Jamshed Cheema, 97.1394% (ICT), at King Edward Medical University; and Afshan Afzal, 96.9879% (AJK, Sudhnuti), at Rawalpindi Medical College.",
+          "This list was late: the quota schedule had the 2nd selection list on 4 December, and it actually appeared on 8 December. The 3rd quota list is scheduled for today, Thursday 10 December — but given the 4-day slip on the 2nd list, do not assume it will appear today; check the quota portal rather than waiting for a notification. The 1st quota list (27 November) gave selected candidates three working days to pay by Bank of Punjab challan and report to their college in person with the paid challan and originals, with a 5:00 PM deadline — but the fee and joining deadline for this 2nd list rides with its own list notice, which we have not read in full, so check the Disclaimer PDF attached to the list on the portal and follow that, not the 1st-list pattern.",
+          "Quota candidates: remember that your list is separate from the public and private UHS lists, and that your aggregate competes only inside your own category. A 97% top in one category says nothing about the floor in another — the Balochistan goodwill floor in the 1st list was far below the ICT top, because the categories do not compete with each other. Our UHS quota 1st-list results guide has the category counts and the joining steps.",
+        ],
+      },
+      {
+        heading: "Worked example: check your own aggregate",
+        paragraphs: [
+          "SZABMU merit is Matric 10% + FSc (Pre-Medical) 40% + MDCAT 50%, with MDCAT scored out of 180 for the 2025 and 2026 tests. Eligibility floors are 60% in FSc (660 out of 1100) and 55% in MDCAT for MBBS (99 out of 180) or 50% for BDS (90 out of 180). Take a student with 1050 out of 1100 in Matric, 1000 out of 1100 in FSc, and 150 out of 180 in MDCAT. Matric contributes 1050 ÷ 1100 × 10 = 9.5455. FSc contributes 1000 ÷ 1100 × 40 = 36.3636. MDCAT contributes 150 ÷ 180 × 50 = 41.6667. Aggregate: 9.5455 + 36.3636 + 41.6667 = 87.5758%.",
+          "What MDCAT score would the same student need for a 90% aggregate? The board marks give 9.5455 + 36.3636 = 45.9091, so the MDCAT must supply 90 − 45.9091 = 44.0909 points, which is 44.0909 ÷ 50 × 180 = 158.7 — so 159 marks. Check: 159 out of 180 gives 44.1667, for a total of 90.0758%; 158 marks gives 89.7980%. For 92% the same boards need 166 MDCAT marks (166 gives 92.0202%; 165 gives 91.7424%). One MDCAT mark is worth 50 ÷ 180 = 0.2778 aggregate points — ten marks are worth 2.78 points, roughly the same as 76 FSc marks. Use the SZABMU aggregate calculator on this site to check your own figure in seconds, and compare it with the aggregate printed against your name on the list.",
+          "As a rough sense of where the NUMS 3rd round ended: an aggregate of 87.5758% sits above the 3rd-list lows at Wah Medical College (87.4750), HITEC (87.4500) and Karachi Institute of Medical Sciences (87.3955), and below the lows at CMH Kharian (87.8502) and the higher colleges. That is a round figure, not a closing merit — later NUMS lists can reach lower, and a seat also depends on your preference order and on vacancies — but it shows how thin the margin is: a single MDCAT mark (0.2778 points) is the difference between being above or below a college's round low.",
+        ],
+      },
+      {
+        heading: "Page notes: what we know, what we refuse to guess",
+        paragraphs: [
+          "Verified on the morning of Thursday 10 December 2026: the two SZABMU 8th-list notices read in full on szabmu.edu.pk/news (news/4067 for FMC, news/4068 for SOD, both dated 08-12-2026) — the 11 December 1:00 PM fee deadline, the 24-hour objection rule, the four-decimal age tie-break and the document-verification condition; the SKZMDC 8th-list fee deadline of 10 December 2:00 PM from our 8 December guide; the NUMS 3rd-list figures from the official PDF as read and row-counted by eprepare (599 rows, 370 new entries, 229 upgrades, college lows 87.3955–88.7456) and the NUMS merit-lists notice (Rs 250,000 open merit / Rs 400,000 overseas, overseas deadline 11 December 9:00 AM, no public open-merit 3rd-list deadline, BDS first week of January 2027); and the UHS quota 2nd list read directly on quotambbs.uhs.edu.pk (214 candidates, dated 08-12-2026, top three aggregates as quoted). Earlier verified facts reused here: the SZABMU 6th/7th-list dates, the private-track schedule (provisional lists 1 and 3 December, complaints closed 5 December 4:00 PM, BDS applications extended to 15 December 6:00 PM), and the quota 1st-list joining pattern.",
+          "Not published, so not printed here: any 8th-list closing aggregate or candidate count for FMC or SOD (the list PDFs were not read); any fee amount for the FMC or SOD 8th lists (your challan governs); any date for the private 1st selected list or for the 9th public lists; any public deadline for the NUMS open-merit 3rd list (your offer letter governs); the UHS quota 2nd-list fee deadline (the list notice governs); and the posting status of the KMU HEC provisional list, which we checked again this morning on cas.kmu.edu.pk/list.php — no HEC-track section was visible, the third morning running, although the list was due on 8 December under Corrigendum Adv 79/2026. Check lists only on szabmu.edu.pk/news, numspak.edu.pk and the official UHS portals — a forwarded screenshot is not a list, and nobody can sell you a seat.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the SZABMU 8th merit list 2026?",
+        answer:
+          "The 8th MBBS merit list for Federal Medical College, Islamabad, and the 8th BDS merit list for the School of Dentistry, Islamabad, both displayed on Tuesday 8 December 2026 on szabmu.edu.pk/news. They are selection lists: the candidates named on them hold a provisional admission if they pay the fee by Friday 11 December 2026 at 1:00 PM.",
+      },
+      {
+        question: "What is the fee deadline for the FMC and SOD 8th merit lists?",
+        answer:
+          "Friday 11 December 2026, 1:00 PM, payable to Federal Medical College or the School of Dentistry as named on your list. Miss it and your provisional admission is cancelled and the next merit list is generated. The fee amount is the one on your own challan — neither notice prints an amount.",
+      },
+      {
+        question: "What happens if I miss the 11 December 1 PM fee deadline?",
+        answer:
+          "Your provisional admission is cancelled and the seat passes to the next candidate on the 9th merit list. There is no grace period in the notices — pay before 1:00 PM on Friday 11 December 2026, and bring your original documents for verification.",
+      },
+      {
+        question: "Can I still object to the FMC or SOD 8th merit list?",
+        answer:
+          "No — the 24-hour objection window ran from the lists' issuance on 8 December and closed during 9 December. Any query, objection or reservation after that is not entertained. Your remedy now is the next list, not a late objection.",
+      },
+      {
+        question: "What is the SKZMDC 8th-list fee deadline?",
+        answer:
+          "Today, Thursday 10 December 2026, at 2:00 PM, payable to SKZMDC Lahore. It is a different list from the FMC/SOD 8th lists — do not confuse the two deadlines: SKZMDC today 2:00 PM, FMC and SOD tomorrow 11 December 1:00 PM.",
+      },
+      {
+        question: "What is the NUMS 3rd selection list 2026?",
+        answer:
+          "NUMS's third MBBS selection list, displayed Tuesday 8 December 2026: 599 rows across eight colleges, 370 new entries and 229 upgrades, with college lows from 87.3955 (KIMS Karachi) to 88.7456 (CMH Multan). No public fee deadline is listed for this open-merit round — check your own offer letter and challan. The overseas 1st list's deadline is 9:00 AM Friday 11 December 2026 (Rs 400,000).",
+      },
+      {
+        question: "What is the UHS quota 2nd selection list 2026?",
+        answer:
+          "The second quota selection list, displayed on quotambbs.uhs.edu.pk on 8 December 2026 (scheduled 4 December), with 214 candidates across the seven reserved categories. The top aggregate is 97.2889% (AJK). The 3rd quota list is scheduled for today, 10 December, but the 2nd list slipped four days, so check the portal. The fee deadline for this round comes in the list notice itself.",
+      },
+      {
+        question: "What is the SZABMU aggregate formula?",
+        answer:
+          "Matric 10% + FSc (Pre-Medical) 40% + MDCAT 50%, with MDCAT out of 180 for the 2025 and 2026 tests. Eligibility: at least 60% in FSc and 55% in MDCAT for MBBS, 50% for BDS. Example: 1050/1100 Matric + 1000/1100 FSc + 150/180 MDCAT = 87.5758%.",
+      },
+    ],
+    relatedCalculators: ["kemu", "duhs", "nums"],
+  },
 ];
